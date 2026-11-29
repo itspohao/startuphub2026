@@ -218,16 +218,11 @@ function initSpContent(team, year) {
   if (!legacy) appendTeamInfo(intro, '產品服務', team.product, '未提供');
   if (!legacy || hasValue(team.stage)) appendTeamInfo(intro, '發展階段', team.stage, '未提供');
   if (!legacy || hasValue(team.found)) appendTeamInfo(intro, '登記時間', team.found, '未提供');
+  if (legacy && hasValue(team.product)) appendTeamInfo(intro, '產品服務', team.product, '未提供');
   if (!legacy || hasValue(team.funding)) appendTeamInfo(intro, '募資階段', team.funding, '未提供');
   intro.addClass('label-text');
 
   var detail = $('.detail');
-  var products = legacy
-    ? (Array.isArray(team.product) ? team.product : [team.product]).filter(hasValue)
-    : [];
-  products.forEach(function (product) {
-    $('<p>').css('font-size', '1.2rem').text(product).appendTo(detail);
-  });
   detailTexts.forEach((text, i) => {
     var block = $('<div>')
       .css('margin-top', '24px')
@@ -251,20 +246,16 @@ function initSpContent(team, year) {
 
     if (i < contentImageCount) {
       var imageName = hasNewContent ? `team_photo_${i + 1}.jpg` : `carousel${i + 2}.jpg`;
-      // 108 年度有產品服務時以該文字作導言；沒有時保留首段先文後圖。
-      var image = $('<img>')
+      // 內容圖放在對應介紹文字之前；封面不重複出現在內文。
+      $('<img>')
         .attr('src', `./assets/images/${year}/${index}/${imageName}`)
         .attr('alt', (team.imageAlts && team.imageAlts[i]) || `${team.name} 產品或團隊介紹圖片 ${i + 1}`)
         .attr('onerror', 'this.src="./assets/images/sme.jpg"')
         .css('margin-bottom', '16px')
         .css('width', '100%')
         .css('aspect-ratio', 'auto')
-        .css('object-fit', 'cover');
-      if (Number(year) === 108 && i === 0 && products.length === 0) {
-        image.css({ marginTop: '16px', marginBottom: 0 }).appendTo(block);
-      } else {
-        image.insertBefore(description);
-      }
+        .css('object-fit', 'cover')
+        .insertBefore(description);
     }
   });
 
