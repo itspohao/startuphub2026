@@ -222,12 +222,12 @@ function initSpContent(team, year) {
   intro.addClass('label-text');
 
   var detail = $('.detail');
-  if (legacy) {
-    var products = Array.isArray(team.product) ? team.product : [team.product];
-    products.filter(hasValue).forEach(function (product) {
-      $('<p>').css('font-size', '1.2rem').text(product).appendTo(detail);
-    });
-  }
+  var products = legacy
+    ? (Array.isArray(team.product) ? team.product : [team.product]).filter(hasValue)
+    : [];
+  products.forEach(function (product) {
+    $('<p>').css('font-size', '1.2rem').text(product).appendTo(detail);
+  });
   detailTexts.forEach((text, i) => {
     var block = $('<div>')
       .css('margin-top', '24px')
@@ -251,7 +251,7 @@ function initSpContent(team, year) {
 
     if (i < contentImageCount) {
       var imageName = hasNewContent ? `team_photo_${i + 1}.jpg` : `carousel${i + 2}.jpg`;
-      // 108 年度第一組先文後圖；其他年度維持先圖後文。
+      // 108 年度有產品服務時以該文字作導言；沒有時保留首段先文後圖。
       var image = $('<img>')
         .attr('src', `./assets/images/${year}/${index}/${imageName}`)
         .attr('alt', (team.imageAlts && team.imageAlts[i]) || `${team.name} 產品或團隊介紹圖片 ${i + 1}`)
@@ -260,7 +260,7 @@ function initSpContent(team, year) {
         .css('width', '100%')
         .css('aspect-ratio', 'auto')
         .css('object-fit', 'cover');
-      if (Number(year) === 108 && i === 0) {
+      if (Number(year) === 108 && i === 0 && products.length === 0) {
         image.css({ marginTop: '16px', marginBottom: 0 }).appendTo(block);
       } else {
         image.insertBefore(description);
@@ -295,13 +295,15 @@ $(document).ready(function () {
   var data = TEAMS[teamYear];
   var team = data && data[teamIndex];
 
+  $('.intro-content').hide();
   if (!team || team.hidden) {
     $('#team-page-title').text('找不到團隊資料');
     document.title = '找不到團隊資料｜新創基地｜新創圓夢網';
+    $('#sp-content').children().not('#team-page-title').hide();
+    $('section[aria-labelledby="other-team-title"]').hide();
     return;
   }
 
-  $('.intro-content').hide();
   var visibleTeams = data.filter(team => !team.hidden);
   initSpContent(team, teamYear);
   initTeamsCarousel(visibleTeams, teamYear);

@@ -4,6 +4,7 @@
 const TEAMS = {
   '108': [
     {
+      hidden: true,
       index: 0,
       name: 'AchievOR',
       youtube: 'EMfJsrog2Cg',
@@ -20,6 +21,9 @@ const TEAMS = {
         'https://www.facebook.com/Achievor-%E8%81%B7%E4%BA%BA%E8%81%9A-1160853094122940/',
     },
     {
+      product: ["個人碳存摺平台（全民碳集）、企業 ESG 減碳數據管理、Web 3.0 數位資產與永續金融服務"],
+      found: "107年5月16日",
+      web: "https://www.greenhope.com.tw/",
       index: 1,
       name: '市民永續股份有限公司',
       youtube: 'TJodlTbzYnQ',
@@ -32,6 +36,8 @@ const TEAMS = {
         'https://www.facebook.com/%E5%B8%82%E6%B0%91%E6%B0%B8%E7%BA%8C-207292653539091/',
     },
     {
+      product: ["Syber 永續報告書系統、DCarbon 碳盤查系統、SustainAI 永續報告書資料庫、企業 ESG 顧問輔導"],
+      found: "108年1月23日",
       index: 2,
       name: '永訊智庫股份有限公司',
       youtube: '6jdpbJD_nsk',
@@ -42,10 +48,11 @@ const TEAMS = {
         '「數據分析顧問諮詢」則是整合上述的搜尋引擎及管理系統，藉以取得內外部的永續資料，透過數據分析完整掌握企業發展CSR的優劣勢。同時，透過推薦系統媒合永續理念相同的非營利組織，將CSR資源投入在需要的對象，促進企業與外部利害關係人的溝通合作。',
       ],
       tags: [0],
-      web: 'https://www.sustaihub.com/aboutus/',
+      web: "https://www.sustaihub.com/",
       fb: 'https://www.facebook.com/sustaihub/ ',
     },
     {
+      hidden: true,
       index: 3,
       name: '阿賴耶電影有限公司',
       youtube: 'Dm08mA5WHk0',
@@ -56,6 +63,8 @@ const TEAMS = {
       tags: [0],
     },
     {
+      product: ["LINE 聊天機器人與 Social CRM 系統、美業歐巴預約管理系統、企業 AI 導入顧問與 KPI 規劃服務"],
+      found: "108年1月17日",
       index: 4,
       name: '思言科技股份有限公司',
       youtube: 'I9nEBMFdV_w',
@@ -64,10 +73,12 @@ const TEAMS = {
         '而團隊組成來自於華碩與WD等世界知名大廠，共同創辦人均有超過五年以上APP軟體開發經驗，我們深知APP開發的痛點與難度，OH!Bot讓中小企業有更好的軟體服務選擇。OH!Bot 讓ChatBot 不只是 Chat Bot，更是一個APP服務',
       ],
       tags: [0],
-      web: 'https://www.ohbottech.com/',
+      web: "https://ohbottech.com/",
       fb: 'https://www.facebook.com/pg/OHBottech/',
     },
     {
+      product: ["AR 校園實境密室遊戲、學科與社會議題教育桌遊、實境解謎包、素養體驗營隊與教師研習課程"],
+      found: "107年12月7日",
       index: 5,
       name: '時習教育有限公司',
       youtube: 'HUmHoDZN9u0',
@@ -76,10 +87,11 @@ const TEAMS = {
         '時習教育的第一個大型專案，便是以AR（擴增實境）看見數學的咖啡廳密室—《沉默記憶》。2017年在深坑國中實施全校遊戲時，一位剛參加完遊戲的學生神采奕奕地說：「老師！我都不覺得有數學啊！」。至今，《沉默記憶》已於50多所學校實施，並成功影響許多學子對數學的觀點與看法。',
       ],
       tags: [0],
-      web: 'http://lifeeducation.mystrikingly.com/',
+      web: "https://lifeeducation.mystrikingly.com/",
       fb: 'https://www.facebook.com/LifeEducationStudio/',
     },
     {
+      hidden: true,
       index: 6,
       name: '翎生科技有限公司',
       youtube: 'Mlo3sA_wZ8E',
@@ -93,6 +105,8 @@ const TEAMS = {
     },
 
     {
+      product: ["Hikingbook 登山離線地圖與行程記錄 App"],
+      found: "108年3月5日",
       index: 7,
       name: '登山書股份有限公司',
       youtube: 'FfgwdBaOWP0',
@@ -104,10 +118,11 @@ const TEAMS = {
         '我們相信，人身為大自然的一份子，都能安全、自在地徜徉並享受山林。至 2019 年初，Hikingbook 已有超過 4 萬使用者、累積超過萬筆全球行程， 並有超過 2,000 份 App 好評。透過創新科技，讓每一位山林愛好者能盡情探索世界每一處山林。',
       ],
       tags: [0],
-      web: 'https://hikingbook.net/',
+      web: "https://zh-tw.hikingbook.net/",
       fb: 'https://www.facebook.com/hikingbookpage',
     },
     {
+      hidden: true,
       index: 8,
       name: '樂易創',
       youtube: '67CnSxSgC8A',
@@ -122,6 +137,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/Letron.MusicAPP/',
     },
     {
+      hidden: true,
       index: 9,
       name: '應用錢包區塊鏈股份有限公司',
       youtube: '1X-W9sAOT7c',
@@ -133,6 +149,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/DappPocket/',
     },
     {
+      hidden: true,
       index: 10,
       name: 'FunFormosa TransMedia WorkInGroup',
       youtube: 'XBKhzH7TIps',
@@ -143,6 +160,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/FunFormosaTMWIG/',
     },
     {
+      hidden: true,
       index: 11,
       name: 'G0V 零時政府國際交流',
       intro: [
@@ -152,6 +170,7 @@ const TEAMS = {
       tags: [1],
     },
     {
+      hidden: true,
       index: 12,
       name: '台灣人工智慧學校校友會',
       youtube: 'hfK67lM_HqE',
@@ -165,8 +184,11 @@ const TEAMS = {
       fb: 'https://www.facebook.com/aiacademy.tw/',
     },
     {
+      product: ["地方創生與公有市場空間活化、集集鐵道支線深度觀光遊程設計、專案管理與產業提案輔導、青年培力與社區營造課程、品牌行銷與影像紀錄製作"],
+      found: "101年9月13日",
+      web: "https://www.facebook.com/villageimpression",
       index: 13,
-      name: '作客',
+      name: "村落印象有限公司",
       youtube: '9lOjW2dmF7g',
       intro: [
         '作客是一種生活型態，存在你我的平凡生活之間， 一個簡單的詞彙，就代表著形形色色的作客生活。',
@@ -182,6 +204,7 @@ const TEAMS = {
   ],
   '109': [
     {
+      hidden: true,
       index: 0,
       name: 'Formosation',
       youtube: '1nRDsnJ7rMo',
@@ -197,6 +220,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/FormosationOralTech/',
     },
     {
+      hidden: true,
       index: 1,
       name: 'WhatSup',
       youtube: 'bwDkPxjqQtQ',
@@ -212,22 +236,21 @@ const TEAMS = {
       fb: 'https://www.facebook.com/WhatSupBest',
     },
     {
+      found: "110年4月14日",
       index: 2,
-      name: '好,日常Profound Life',
+      name: "關於日常有限公司",
       youtube: 'LVw3msoZYDg',
       intro: [
         '好，日常是一個以「旅行，就是走入在地人的日常」為核心價值的旅行企劃團隊，我們希望能與這塊土地有更深的連結，去改變打卡踩點的旅遊文化，帶大家深入島嶼去探索那些關於山海、關於每個在地的真實感動。',
       ],
-      product: [
-        '與在地連結緊密的獨特行程：深入在地蹲點，盤點地方知識與文化內涵；以影像、文字紀錄去保存、呈現在地文化；以業界經驗去合作，培力地方團隊並共同策劃及執行各類主題旅行。',
-        '與在地議題連結的活動、展覽與講座：作為在部落紀錄後的延伸，除了以議題講座、分享會、或展覽的方式以外，也可以是部落廚房或在地手作教學的課程，最終將偏鄉議題、生活風格都帶入都市中呈現。',
-      ],
+      product: ["台灣在地文化深度小團旅遊、永續旅行客製規劃與地方風土體驗活動"],
       tags: [0],
       web: 'https://www.profoundlifetw.com/',
       fb: 'https://www.facebook.com/ProfoundLifeTW/',
       ig: 'https://www.instagram.com/profoundlifetw/',
     },
     {
+      found: "108年9月11日",
       index: 3,
       name: '好好文薈工作室',
       youtube: 'C9e4kGHmKM0',
@@ -236,12 +259,13 @@ const TEAMS = {
         '團隊組成涵蓋雜誌總編、社區大學講師、童書繪本編輯、影像導演、品牌公關等深耕內容行銷與文化傳播之從業人員。',
         '我們期待以美好的生活為核心，著重質感風格的人事物為半徑，藉由各種有趣的課程講座、合作提案及內容型態，透過人與人間的真實連結與交流，串連起人們對於日常美好的想像，進而找回生命中的好感與溫度，活出自己喜歡的模樣。',
       ],
-      product: [],
+      product: ["Better Life 好感生活研究所 - 生活風格品牌、跨界文創商品開發、生活美學策展體驗、生活風格出版與數位媒體內容"],
       tags: [0],
-      web: '',
+      web: "https://www.betterlife.tw/",
       fb: 'https://www.facebook.com/betterlife.taiwan/',
     },
     {
+      hidden: true,
       index: 4,
       name: '奇策智能雲端股份有限公司',
       youtube: 'gwxc3XsT5eA',
@@ -259,6 +283,7 @@ const TEAMS = {
       fb: '',
     },
     {
+      hidden: true,
       index: 5,
       name: '姸禾國際有限公司',
       youtube: '',
@@ -274,6 +299,7 @@ const TEAMS = {
       fb: '',
     },
     {
+      hidden: true,
       index: 6,
       name: '恒貞科技有限公司',
       youtube: 'M74y6sgEcrk',
@@ -294,6 +320,7 @@ const TEAMS = {
       fb: '',
     },
     {
+      hidden: true,
       index: 7,
       name: '高尼亞',
       youtube: 'qZv_E_tLwQU',
@@ -313,6 +340,7 @@ const TEAMS = {
       fb: '',
     },
     {
+      hidden: true,
       index: 8,
       name: '樂易創股份有限公司',
       youtube: '4vP86EYyiyI',
@@ -334,6 +362,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/Letron.MusicAPP/',
     },
     {
+      found: "108年8月22日",
       index: 9,
       name: '織智韻創有限公司',
       youtube: 'PnPuoc79w1U',
@@ -341,15 +370,13 @@ const TEAMS = {
         'Inspire Your Passion and Help You Take Action!',
         '我們是一間支持更多人找到人生方向，實踐自我價值的教育企業！',
       ],
-      product: [
-        'LIFE DESIGNER從15年第一線實務教育經驗出發，已引導超過120位年輕人為自己的人生做出行動與改變，並針對多數年輕人常面臨到的問題，於2019年底出版成《出發！成為我們期待的大人-給年輕人的30個關鍵字》一書。',
-        '我們公司為個人提供量身訂做的人生設計服務，為了有效服務更多人實踐自我，人生設計服務系統建構出六大「人生設計模組」，分別是：時間管理模組、提升勇氣模組、溝通表達模組、增加自信模組、目標實踐模組、人生迷惘模組。將過往的引導經驗模組化，以便能有效率的支持更多年輕人找到自己的航道與值得奮力一搏的人生方向與理想！',
-      ],
+      product: ["人生設計服務系統"],
       tags: [0],
-      web: 'https://www.ohya8.com/',
+      web: "https://designyourlife.mystrikingly.com/",
       fb: '',
     },
     {
+      hidden: true,
       index: 10,
       name: '豐誠秀極有限公司',
       youtube: '5Q9SaQR-G9A',
@@ -365,24 +392,21 @@ const TEAMS = {
       fb: '',
     },
     {
+      found: "110年2月2日",
       index: 11,
-      name: '璨禾',
+      name: "璨禾有限公司",
       youtube: 'SYBJS-CF1DA',
       intro: [
         '創辦人張益彰有鑑於台灣傳統文化一直未能受重視，且民眾普遍有負面觀感，若不想辦法導正民眾的成見，日久恐國人將遺棄且鄙視自我文化價值。',
         '團隊深覺如此有價值的台灣傳統文化舞蹈，應給於創新與傳承的新生命，為了打造一個廣納台灣傳統文化創新藝術的推廣平台，深根文化融合現代表演藝術創新，期望透過這個平台能創造新潮流，讓下一代的年輕人對台灣在地文化更有認同感，也改變民眾 之負面觀感，更能認知到傳統文化之價值，也能吸引更多對台灣文化表演藝術與新創產業的同好投入展演與文創研發，團隊積極與各產業跨域合作，聯名文創新產品，期望創造更多的工作機會，並爭取國際展演曝光，發展出更多全新樣貌，讓台灣傳統文化的美被世界看見！',
       ],
-      product: [
-        'MV 製作：2019年與英國流行天團 Clean Bandit 清潔的盜賊合作執行 MV 製作。',
-        '家將祈福舞演出：創新的型態，將街舞藝術融合台灣家將文化，受邀雙十國慶總統府前演出，獲觀光局邀請至印度、越南、泰國，跨國際交流演出。',
-        '文創周邊：衣服、帽子、毛巾，將品牌精神理念置入文創，周邊商品銷售專業藝術視覺設計。',
-        '跨域商業合作：成功合作案例《打鬼PAGUIPAGUI》採用 Unreal Engine 4 Unreal Engine 4 研發的，在PC電玩遊戲上以神將的腳色進行遊戲對戰，具備創新、科技、文化創意，別於以往商業模式。',
-      ],
+      product: ["禾一文化傳承舞團(表演藝術、文創產業、舞蹈教學)"],
       tags: [0],
-      web: '',
+      web: "https://www.facebook.com/hoyidancecrew/",
       fb: 'https://www.facebook.com/hoyidancecrew/',
     },
     {
+      hidden: true,
       index: 12,
       name: 'Skills for U',
       youtube: 'lv9WaWQK61Y',
@@ -401,6 +425,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/Craftsmanship.Insights/',
     },
     {
+      hidden: true,
       index: 13,
       name: 'STARTBOARD',
       youtube: 'PD8wc4zJnSI',
@@ -415,6 +440,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/STARTBOARD.co',
     },
     {
+      hidden: true,
       index: 14,
       name: '台灣人工智慧學校校友會',
       youtube: 'tLD5xfY2Z_I',
@@ -429,28 +455,22 @@ const TEAMS = {
   ],
   '110': [
     {
+      found: "110年5月17日",
       index: 0,
       name: '哈彼科技股份有限公司',
       youtube: 'CwiLT0Edr5U',
       intro: [
         'HAVFIT團隊創業旨在提升國人更好的生活型態，專注於行銷、策略、與新媒體整合，透過團隊成員的組成背景與市場趨勢，初期以媒體商模快速進入市場、佈局，利用「內容電商」優勢呈現募資影音、線上數位課程，並建立「全台健身運動媒體線上課程平台」，以優質的內容編輯企 劃，打破每個人對於健身運動文化裡的傳統框架，持續挑戰自我，創造更好的 自己。Enjoy Challenges, Empower Yourself.',
       ],
-      product: [
-        '「HAVFIT健身運動媒體線上課程平台」主要產品與服務：以新聞媒體「內容電商」形式為基底，打造「全台健身運動媒體線上課程平台」，從「廣編文章」、「廣告版位」、「課程企劃」、「教學內容」、「課程製作」、「專業文章撰寫」、「平台服務提供」等各個面向，提供品牌企業、老師、學員全面性的解決服務方案。',
-        '透過不同運動、健身屬性目標族群，打造專屬話題內容，HAVFIT共分為五大頻道，微健身生活、運動潮流、打卡秘境、美味增脂、運動專輯為主。',
-        '1. 微健身生活：以初學者健身、生活運動為基礎做介紹，適合辦公室上班族、0-1的初學者觀看，養成微運動習慣。',
-        '2. 運動潮流：運動、潮流、健身為主的單品搭配介紹，包含各品牌服飾、鞋款、戶外用品、防曬單品、防水彩妝等與運動健身相關之介紹。',
-        '3. 打卡秘境：蒐集全台灣國內外健身、運動打卡景點，包含戶外運動、極限運動、國內外運動秘境。',
-        '4. 美味減脂：運動健身前後適合的飲食，包含健身餐點、美味增肌減脂餐廳介紹。',
-        '5. 運動專輯：專訪對象以名人、校園社團、企業為主，針對熱愛運動的故事為出發點，帶出運動、健身的影響力，感染更多人熱愛運動。',
-      ],
+      product: ["HAVFIT-健身運動媒體線上課程平台"],
       tags: [0],
-      web: 'https://havfit.com/',
+      web: "https://www.havppen.com/",
       fb: 'https://www.facebook.com/havfit.tw/',
       ig: 'https://www.instagram.com/havfit/',
       podcast: 'https://baabao.com/single-episode/7181698?to=1626165415736&s=TIflJ',
     },
     {
+      hidden: true,
       index: 1,
       name: '拉拜股份有限公司',
       youtube: '8E5Z561S5yw',
@@ -469,6 +489,7 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/7136621?to=1626165434498&s=EkSxU',
     },
     {
+      hidden: true,
       index: 2,
       name: '大城技研有限公司',
       youtube: '',
@@ -482,21 +503,20 @@ const TEAMS = {
       tags: [0],
     },
     {
+      found: "109年4月6日",
       index: 3,
       name: '台灣碳材有限公司',
       youtube: 'pHwGAyMjoJE',
       intro: [
         '台灣碳材技術團隊具有優異的發明創新能力，保持公司技術的不斷領先和應用產品不斷研發。技術團隊累積多年於碳材料領域之材料開發、生產以及產品應用之經驗，提供優質且具競爭力之產品，提供客戶最佳解決方案。',
       ],
-      product: [
-        '產品：擁有自主之產品開發技術及量產能力，提供高性能、具高度競爭力之散熱產品。產品組合包含5G產業用散熱片、散熱塗料、散熱複合材料、導電複合材料、先進材料分析與測試。',
-        '服務： 提供高散熱複合材料，主攻台灣、大陸、韓國與日本手機供應鏈及網通廠商，搶攻中高端5G產業市場。經營團隊具多年實務歷練，擁有自主產品開發技術及量產能力。產品已通過數家大廠之驗證，提供高品質、具高度競爭力之散熱產品或產品組合方案，提供便於使用、且解決客戶問題的產品予終端客戶。',
-      ],
+      product: ["先進碳材研發製備、高階散熱與電池導電方案、客製化材料配方與製程導入、低碳永續與碳管理顧問"],
       tags: [0],
-      web: 'http://www.tcmc.global/TW/',
+      web: "https://tcmc.global/",
       podcast: 'https://baabao.com/single-episode/6784118?to=1621928124534&s=WUtUj',
     },
     {
+      hidden: true,
       index: 4,
       name: '享廚好食有限公司',
       youtube: 'YwUNyZpmS4I',
@@ -513,6 +533,7 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/6635913?to=1621928025571&s=O3kno',
     },
     {
+      hidden: true,
       index: 5,
       name: '島島有限公司',
       youtube: 'it7l3oimLts',
@@ -530,56 +551,46 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/7221612?to=1626430178167&s=LgYLN',
     },
     {
+      found: "108年1月19日",
       index: 6,
-      name: '為烽科技有限公司',
+      name: "為烽科技股份有限公司",
       youtube: 'SMCFdT6p-8w',
       intro: [
         '根據研究發現，高達 90% 的機械錶主沒有能力判斷手錶機芯的狀況；我們用儀表板和里程數來判斷愛車是否保養，那機械錶呢？',
         'TECH&WATCH由一群喜歡機械錶的夥伴組成，我們相信科技進步不會削弱機械錶的價值，反而可以讓愛錶得到更好的照顧！',
       ],
-      product: [
-        '透過專利檢測技術與手錶收藏盒的結合，讓你掌握機芯狀態，從芯認識愛錶；對於機芯的判斷，不用複雜檢測儀器，也無需往返錶店。手機就能輕鬆掌握，一張圖簡單掌握，別等心愛的手錶損壞才去處理，TECH&WATCH讓照顧機械錶變簡單。',
-      ],
+      product: ["Weaven-結合軟硬體感測與 App 監測的機械錶智慧收藏盒與養護解決方案。"],
       tags: [0],
-      web: 'https://www.technwatch.com/shop',
+      web: "https://www.weaven.co/",
       fb: 'https://www.facebook.com/Techwatch-2372669086342218',
       ig: 'https://www.instagram.com/techandwatch2019/',
       podcast: 'https://baabao.com/single-episode/6461144?to=1621927942775&s=QYGRN',
     },
     {
+      found: "108年12月23日",
       index: 7,
       name: '啟夢股份有限公司',
       youtube: 'CL9wTp-EUrI',
       intro: [
         '啟夢致力於協助高中生探索大學科系，解決學生迷惘的問題。啟夢創辦人許匡毅在高中時曾經化學很好，以為適合讀化學系，沒想到進入大學後，才發現化學系不適合自己，選錯科系。「因為曾經經歷選錯系的痛苦，我希望解決台灣高中生迷惘，選錯科系的問題。」因此，在與專家討論後，開發獨家的「系統化」探索科系方法：求廣、求深、求透，利用十四項探索任務、地毯式介紹科系類別、達人見面、科系體驗活動、教材體驗、閱讀入門書等方式，協助學生經歷完整探索科系的過程，釐清適合自己的科系方向。',
       ],
-      product: [
-        '【自然組營隊】',
-        '科系探索X學習歷程檔案，一次探索自然組59種類別的雙價值營隊，一次滿足您雙需求。啟夢營隊5天，涵蓋自然組所有科系類別，包含：資訊、工程、醫藥衛生、生命科學、生物資源、數理化、地球環境等學群。我們期望藉由一次的營隊，可以讓同學經歷完整探索科系的過程，找到適合自己的科系方向，並且將這過程做出一份學習歷程檔案。',
-        '【社會組營隊】',
-        '科系探索X學習歷程檔案，一次探索社會組65種類別的雙價值營隊，一次滿足您雙需求。啟夢營隊4天，涵蓋社會組所有科系類別，包含：設計、社會心理、大眾傳播、外語、文史哲、教育、法政、管理、財經、遊憩等學群。我們期望，同學在營隊中可以系統化探索，釐清適合自己的方向，並且將這過程做出一份學習歷程檔案。',
-        '【學習歷程檔案講座】',
-        '《學習歷程檔案示範場》由創辦人許匡毅示範一次從0到1的製作過程。《學習歷程檔案規劃場》由創辦人許匡毅帶你規劃高中三年的學習歷程檔案進度'
-      ],
+      product: ["專為國高中生打造的系統化科系探索與生涯規劃教育平台。"],
       tags: [0],
-      web: 'https://enlightendream.weebly.com',
+      web: "https://enlightendream.com/",
       fb: 'https://www.facebook.com/enlightendream',
       podcast: 'https://baabao.com/single-episode/6953025?to=1623317014035&s=LO5jL',
     },
     {
+      found: "107年3月13日",
       index: 8,
-      name: '婕崴服飾有限公司',
+      name: "婕崴實業有限公司",
       youtube: 'Rxy4ZBluyjk',
       intro: [
         'Just Achieve eXcellence',
         '追求卓越，取得非凡',
         'JAX WEAR是由一群輔大織品人創立的服飾品牌，畢業後將織品系所學，創造出可以登上國際時裝伸展台的設計師品牌。',
       ],
-      product: [
-        'JAX WEAR時裝設計師品牌，提供單品多穿、跨場合領域的台灣機能布料服飾。從實體店面延展到虛擬銷售，從時尚休閒運動服飾研發到科技智慧織品，因應市場的趨勢，不斷突破與改革，讓JAX WEAR走出自己的一條路。',
-        '產品針對東方體型量身訂做，並結合時裝版型來做設計，在不同素材中激盪出精彩的火花，尤其線條的設計收邊上非常簡約俐落，增添更多的時尚感。',
-        'JAX WEAR利用造型與布料上的專業，提供消費者兼顧休閒運動及都會職場都舒適的穿著選擇。在款式設計與環保科技布料的使用上，都希望能落實企業責任，以永續環保與經營為目標，而不是平價快時尚。',
-      ],
+      product: ["JAX WEAR - 智慧穿戴機能衣"],
       tags: [0],
       web: 'https://www.jaxweartw.com/',
       fb: 'https://www.facebook.com/jaxweartw/',
@@ -587,6 +598,7 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/7046005?to=1626165474434&s=uyZDI',
     },
     {
+      hidden: true,
       index: 9,
       name: '智運國際科技股份有限公司',
       youtube: 'bZ6OerrpTxo',
@@ -603,21 +615,21 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/6996850?to=1623729374000&s=mg82g',
     },
     {
+      found: "108年9月9日",
       index: 10,
       name: '數位身分股份有限公司',
       youtube: 'LWtN0NZdUbY',
       intro: [
         'AuthMe由白帽駭客、連續創業家所組成，致力於打造更安全、更有效率、更準確的身分認證解決方案。',
       ],
-      product: [
-        'AuthMe結合由深度學習構建的人臉、活體檢測技術，加上高準確度證件查驗系統，可幫助任何需要確認使用者真實身分的場景，以更有效率、更準確、更安全的方式確認使用者是否為證件持有人本人，且為真人，同時可確保流程合規。可解決現行身分認證、KYC時的使用者體驗差、等待時間長、仰賴大量人力等問題。方案獲得金管會指導之第一屆監理科技黑客松優勝，並已獲金融機構、共享交通工具平台、線上教育平台採用。',
-      ],
+      product: ["AuthMe 數位身分認證解決方案"],
       tags: [0],
-      web: 'https://authme.com/',
+      web: "https://authme.com/zh_tw/",
       fb: 'https://www.facebook.com/helloauthme',
       podcast: 'https://baabao.com/single-episode/6752091?to=1621928093591&s=iMyNj',
     },
     {
+      found: "106年10月18日",
       index: 11,
       name: '樂沃天創意股份有限公司',
       youtube: 'HgcPaiwY_hY',
@@ -625,15 +637,14 @@ const TEAMS = {
         '因為聲音無所不在也無可避免。 Level 10將音響設計結合生活，透過電聲量測及模組化設計，創造新產品的同時更希望減少一次性的模具開立，在創造與節約之間取得最大的平衡。',
         'Level 10團隊將產品構想至交付顧客手中，平均只花了6個月的時間，這除了背後有強大的工程能力之外，最重要的是團隊有許多的良好關係，在資源整合上取得快速的回饋，透過時下最熱門且最重要的募資平台及社群媒體行銷，不斷地跨界舉辦試聽活動，將好聲音真正的與生活結合！',
       ],
-      product: [
-        '音響產品開發、銷售及租賃服務，集結團隊成員不同的專長及創意，透過不同形式的試聽會，增添新鮮感之外，更讓不同族群的消費者可以體驗Level 10帶來好的理念及產品，未來將結合更多資源發展出更具商業性的行銷模式！',
-      ],
+      product: ["360 Peak 沉浸式音響"],
       tags: [0],
-      web: 'http://level-ten.com/',
+      web: "https://www.facebook.com/Level10ForLife/?locale=zh_TW",
       fb: 'https://www.facebook.com/Level10ForLife',
       podcast: 'https://baabao.com/single-episode/6708776?to=1621928071814&s=JOF13',
     },
     {
+      hidden: true,
       index: 12,
       name: '澔心科技股份有限公司',
       youtube: 'tRY59kj8qqg',
@@ -649,48 +660,43 @@ const TEAMS = {
       podcast: 'https://baabao.com/single-episode/6822179?to=1621928153772&s=Gd7gV',
     },
     {
+      found: "108年1月17日",
       index: 13,
       name: '螞蟻帝國企業有限公司',
       youtube: 'OV52C0m_P5k',
       intro: [
         '螞蟻帝國深信螞蟻會是改變世界的重要關鍵，致力讓螞蟻成為我們生活中真正不可或缺的一份子，因此積極的與各領域進行異業合作，找出幫助改善人們與大自然的任何可能性，達到如同螞蟻團結合作結果。',
       ],
-      product: [
-        '以規模化螞蟻飼養為核心技術，藉由長期規模化飼養經驗開發螞蟻飼養相關商品，如螞蟻飼養生態缸、飼養相關配件用品，並提供客制化缸體打造服務、課程與講座、寄養服務等，讓一般大眾可以輕易的觀察到野外也無法親眼目睹的螞蟻微生態。',
-      ],
+      product: ["螞蟻飼養、客製化場景打造及生態博物館體驗"],
       tags: [0],
-      web: 'http://www.empireofants.com/',
+      web: "https://www.empireofants.com/",
       fb: 'https://www.facebook.com/Empireofants',
       podcast: 'https://baabao.com/single-episode/7084381?to=1626165457905&s=nVJ2i',
     },
     {
+      found: "111年8月2日",
       index: 14,
-      name: '貓特藍提斯',
+      name: "貓特藍提斯有限公司",
       youtube: 'x0kF7BSBvIc',
       intro: [
         '由一群喜愛貓狗或是想守護可愛毛朋友的團隊組成，有研發能力、食品科學專業、熱情敬業、聽見寵物的需求，透過美毛乾洗粉、AI吸毛器等產品，並持續完善寵物與主人間的服務，解決困擾，搭起寵物來到我們生命中的意義橋樑。',
       ],
-      product: [
-        '為延長寵物下一次洗澡前的抗菌保護力，就算舔食也不會對身體產生負擔，開發安全無毒零化學「美毛乾洗粉」，解決寵物怕水的困擾，透過簡單撒、梳、刷輕鬆清潔毛孩的毛髮，就能讓第一層皮膚杜絕細菌的侵擾。守護牠們基本健康。除了無化學，更以食品等級的規格製作，加入天然花草，產品曾入選國際選美冠軍貓的指定品。',
-        '目前正積極研發寵物專用AI 吸毛器，結合智能科技串聯 APP 大數據，主人可藉由分析了解毛孩的掉毛量是否正常,了解寵物說不出的心情&狀態；此外，團隊也努力朝向 Podcast 或寵物溝通師等平台服務，試圖打造一個全方位、由內而外的橋樑，提升顧客與毛孩的親密感，也為生活樂趣加分。',
-        '愛牠，也愛地球，透過寵物環保乾洗粉，三步驟即可輕鬆完成乾洗，使用安全食品級原料製成，寵物舔食無慮，貫徹從寵物身心健康到地球資源守護的目標。',
-      ],
+      product: ["免水洗寵物乾洗粉、天然環保洗護用品及智慧型寵物清潔護理產品與服務"],
       tags: [0],
-      web: 'https://www.catlantis.tv',
+      web: "https://www.pinkoi.com/store/catlantis",
       fb: 'https://www.facebook.com/www.catlantis.tv',
       ig: 'https://www.instagram.com/catlantis_8cat/',
       podcast: 'https://baabao.com/single-episode/6509878?to=1621927994779&s=DMvnw',
     },
     {
+      found: "107年10月25日",
       index: 15,
       name: '躍嵐國際有限公司',
       youtube: 'HasIM2cbL1Y',
       intro: [
         '我們是熱愛大自然的戶外人， Outrange是我們「突破框架」的精神，箭頭象徵著走向戶外，也象徵著前進的驅動力，我們正在研發使用友善自然的永續原料製造商品，藉由產品散播與大自然永續共存的精神。',
       ],
-      product: [
-        '我們研發機能與潮流兼具的運動用品，嚴選全球一線品牌，如國家地理、UFC、TUSA等等合作夥伴，做為您戶外運動與室內健身的最佳夥伴！同時我們提供企業單位客製化服務，我們的研發及設計團隊可以協助您客製化防水袋、防水包、保溫瓶等等運動用品，作為企業禮贈品、活動紀念品、賞車禮，提供從設計、打樣、檢測、量產到包裝一條龍服務。',
-      ],
+      product: ["Outrange運動衣物"],
       tags: [0],
       web: 'https://www.outrange.com.tw/',
       fb: 'https://www.facebook.com/outrangeselect/',
@@ -700,24 +706,23 @@ const TEAMS = {
   ],
   '111': [
     {
+      found: "111年11月22日",
+      web: "https://cocoonbra.com/",
       index: 0,
-      name: 'Cocoon內衣革命',
+      name: "破繭有限公司",
       youtube: 'IldjM_yQYaw',
       intro: [
         'Cocoon內衣革命是專注亞裔女性的數位內衣量身和購買平台。因為了解亞裔購買內衣的困難，Cocoon從頭開始打造屬於我們的劃時代內衣平台，陪同這個世代的內衣著用者重新定義內衣的意義和功能。',
         'Cocoon內衣革命核心目標是「打破常規、創造滿足多元需求的內衣平台」。我們相信不論年紀、尺寸、性別認同、性向，只要有內衣的需求，就應該被考量進產品設計和購物的過程，我們陪同內衣著用者更了解自己的內衣需求並提供多元的選擇。',
         'Cocoon致力於讓內衣知識普及化、購買系統現代化和產品選擇多元化。'
       ],
-      product: [
-        'Cocoon內衣革命透過量身數據和內衣購物的結合、建立最完整的亞裔身形數據資料庫，以此打造能媒合體型、需求和偏好的內衣推薦平台，讓亞裔內衣著用者能夠不出門就能擁有舒適合身又多元的內衣選擇。',
-        '根據調查80%的女性都穿錯了內衣、甚至將近100%的內衣著用者都有因為穿錯內衣感受過身體的不適或疼痛。透過大量資料分析和使用者調查，Cocoon考量胸部立體形狀的特性，了解到僅憑藉測量上下胸圍是遠遠不夠判斷內衣合身與否的。',
-        'Cocoon將推薦系統設計納入三維空間的思考模式，針對亞裔特有骨架較小、下胸圍窄、和不同胸型等體型特徵，建立亞裔專屬的身形數據資料庫，讓亞洲穿內衣的朋友們只要簡單輸入量身資訊就能透過有數據支持的身體分析輕鬆找到合身舒適而喜歡的內衣產品！',
-      ],
+      product: ["亞裔女性的數位內衣量身和購買平台，提供三維身形數據分析、個人化內衣推薦媒合及線上選購服務"],
       tags: [0],
       fb: 'https://www.facebook.com/cocoonbra/',
       ig: 'https://www.instagram.com/cocoon.bra/',
     },
     {
+      hidden: true,
       index: 1,
       name: 'NFT Bottler加密裝瓶廠',
       youtube: 'DAav8_PI7yk',
@@ -731,22 +736,21 @@ const TEAMS = {
       tags: [0],
     },
     {
+      found: "110年08月23日",
       index: 2,
-      name: '大話中文有限公司',
+      name: "大話中文股份有限公司",
       youtube: '4G0xbqimd5Q',
       intro: [
         '大話中文為華語成人學習者提供一個最自由、有深度的補充材料平台，讓成人學習者用興趣帶動學習，推廣中文和華人文化。',
       ],
-      product: [
-        '致力於在傳統的華語學習框架外提供中、高級的華語學習者一份最自由的中文學習雙週刊 《大話中文教室》。',
-        '透過五大選題 : 時事、文化、生活、商業、文學，引發學習者的熱情，讓他們說自己想說的話，談自己想談的國際性話題。',
-      ],
+      product: ["AI 中文教學工具箱、AI 客製化華語教材與學習歷程平台、Chinese Fluent Club 線上中文讀說俱樂部、大話中文雙週刊與文化線上課程"],
       tags: [0],
-      web: 'https://dahuachinese.com/',
+      web: "https://dahua.ai/",
       fb: 'https://www.facebook.com/dahuachinese',
       ig: 'https://www.instagram.com/dahuachinese/',
     },
     {
+      hidden: true,
       index: 3,
       name: '小耳朵文化傳媒股份有限公司',
       youtube: 'fJ9ftUHCHGU',
@@ -761,6 +765,7 @@ const TEAMS = {
       fb: 'https://www.facebook.com/momanddadstory',
     },
     {
+      hidden: true,
       index: 4,
       name: '少女凱倫有限公司',
       youtube: 'rewNPwfg2qM',
@@ -776,6 +781,7 @@ const TEAMS = {
       ig: 'https://www.instagram.com/crossover.vip/',
     },
     {
+      hidden: true,
       index: 5,
       name: '木時宜家股份有限公司',
       youtube: 'wIWApIlRKY8',
@@ -792,23 +798,20 @@ const TEAMS = {
       ig: 'https://www.instagram.com/mooment.select/',
     },
     {
+      found: "109年7月29日",
       index: 6,
       name: '艾柏雲端有限公司',
       youtube: 'hCm-EKAvsPE',
       intro: [
         '艾柏雲端由Peter 與 Bouchen 在2020成立。兩人共同有超過10年的新創經驗。',
       ],
-      product: [
-        '幫助中小企業加速成長、增進勞資平權的人力管理系統。',
-        '1.從排班、考勤管理、到薪資的自動化減少九成以上的人工核算時間。',
-        '2.勞基法防呆功能，不必再擔心檢舉或勞資糾紛。',
-        '3.以數據化的方式有效管理人力成本，避免超支。',
-      ],
+      product: ["改善雇傭關係的智慧人力系統"],
       tags: [0],
       web: 'https://www.aiboucrew.com/',
       fb: 'https://www.facebook.com/aiboucrew',
     },
     {
+      found: "110年03月04日",
       index: 7,
       name: '艾提爾動畫影像有限公司',
       youtube: 'pAV6_17em68',
@@ -816,45 +819,40 @@ const TEAMS = {
         '「艾提爾動畫」的目標是，製作有機會獲得影音串流平台(Netflix、Disney+)支持的國際原創動畫。',
         '也透過現今蓬勃發展的「區塊鏈元宇宙時代」，為各領域各企業創造專屬的NFT數位商品，並為客戶打造獨一無二的3D虛擬空間。',
       ],
-      product: [
-        '【NFT區塊鏈服務項目】',
-        'NFT內容創作類：NFT設計與製作(ex:平面、動畫)、NFT宣傳動畫、NFT宣傳影像與拍攝、NFT行銷宣傳與曝光、NFT展覽與規劃、AR VR MR XR動畫製作',
-        'NFT入門與進階類：區塊鏈相關知識教學、區塊鏈與NFT操作、NFT賦能規劃、NFT社群規劃、協助NFT各平台比較與上架、協助商家在元宇宙空間進行商業建置、協助虛擬商品買賣與土地買賣(不介入買賣 僅從旁協助)',
-        '礦機硬體建置類：專業礦機組裝、專業礦場規劃、24hr安全監控礦機託管、上鏈與智能合約建立、工作站硬體設備規劃與組裝、AR VR MR XR程式與軟硬體建置',
-      ],
+      product: ["原創動畫製作、NFT數位內容設計、區塊鏈應用及元宇宙3D虛擬空間建置"],
       tags: [0],
       web: 'https://www.ateatw.com/',
       fb: 'https://www.facebook.com/ateastudio',
       ig: 'https://www.instagram.com/ateatws/',
     },
     {
+      found: "110年05月05日",
       index: 8,
       name: '明健聯合股份有限公司',
       youtube: 'VEZoYkgoxRI',
       intro: [
         '開發了全球第一個針對急重症者患者進行連續即時腹內壓監測之膠囊系統PressureDot，為急重患者的臨床監測和護理提供了便捷的解決方案。',
       ],
-      product: [
-        '「PressureDOT」是全世界最小的即時壓力量測膠囊，提供超過144小時連續遠端精準判讀，透過AI演算法提供醫護人員臨床手術判斷。',
-      ],
+      product: ["「PressureDOT 即時腹內壓力監測膠囊」- 結合硬體與醫學專業，提供醫護人員即時、安全的腹內壓力監測工具"],
       tags: [0],
-      web: 'http://www.dotspace.com.tw',
+      web: "https://www.dotspaceinc.com/index.php?lang=tw",
       fb: 'https://www.facebook.com/pressuredot',
     },
     {
+      found: "110年12月01日",
       index: 9,
       name: '覓食顧問股份有限公司',
       youtube: 'Y2ABqgYtnPw',
       intro: [
         '改善傳統生產者、食品供應商資訊不透明及低度數位化的問題，讓優質的食材更容易搜尋以被更多人看到，運用科技改善電話、傳真報價等流程例行性叫貨流程，提高採購效益。',
       ],
-      product: [
-        '食材地圖（iFoodmap）建立了全台最完善的食材資料庫，協助餐飲業者、私廚、團膳、團購業者、食品加工廠、消費者等媒合生產者、貿易商、批發商等各式供應商，提供找食材、媒合、報價、採購的一站式服務。找食材、賣食材就上食材地圖。',
-      ],
+      product: ["全台最大的B2B食材採購媒合平台"],
       tags: [0],
-      web: 'https://www.ifoodmap.com.tw',
+      web: "https://www.ifoodmap.com.tw/",
     },
     {
+      found: "109年04月27日",
+      web: "https://www.facebook.com/originlimit",
       index: 10,
       name: '連橫生技股份有限公司',
       youtube: 'wWvf_47BVD8',
@@ -862,13 +860,12 @@ const TEAMS = {
         '透過再製給予農林基質重生機會，轉廢為寶，轉化為工業材料的全循環方案。',
         '連橫生技股份有限公司投入循環經濟領域，使用農林基質作為原料，結合實驗室進行再利用技術開發，轉化為工業材料並解決在地環境問題。降低生產成本並同時以專利進行成果保護。',
       ],
-      product: [
-        '連橫生技目前將目標鎖定在動物墊料(貓砂)市場、新包裝材料市場以及生物質可分解技術，預計2022年設立規模化應用基地。提供技術轉移&產品生產以及專利授權等服務。',
-      ],
+      product: ["運用農業剩餘資材與生廚餘再生技術，提供環保天然貓砂研發代工及低碳生廚餘處理系統等循環經濟解決方案。"],
       tags: [0],
       fb: 'https://www.facebook.com/originlimit',
     },
     {
+      hidden: true,
       index: 11,
       name: '樂彩手感原創工作室',
       youtube: 'Y7wqp39ai4U',
@@ -885,6 +882,7 @@ const TEAMS = {
       ig: 'https://www.instagram.com/leshine2020/',
     },
     {
+      found: "109年10月06日",
       index: 12,
       name: '適才科技股份有限公司',
       youtube: 'IjcGoCpPTsA',
@@ -892,14 +890,13 @@ const TEAMS = {
         'KOLABLE = KOL + ABLE',
         'KOL 代表的是關鍵意見領袖 (Key Opinion Leader) 而 ABLE 在英文字根的意思是讓某人擁有某項能力，我們希望能夠為我們的用戶賦能，帶給他們成為意見領袖的能力，讓他們的內容被看見，進而創造更大的價值！',
       ],
-      product: [
-        'KOLABLE 整合了內容管理系統 (Content Management System, CMS) 與電子商務系統 (E-Commerce System, EC) 的兩種概念，透過提供線上影音串流、Podcast、圖文等各式內容類型，搭配訂閱制、募資、限時特賣等銷售機制，打造國內最完整的內容商務系統 (Content Commerce System)，擁有超過三百項功能與五十種以上技術模組，除了國內親子天下、康健雜誌、雲門舞集等知名企業外，已於今年擴展至東南亞市場，成為內容付費解決方案的第一選擇。',
-      ],
+      product: ["專為自媒體、知識創作者、線上教育、企業內訓打造的一站式SaaS系統。"],
       tags: [0],
-      web: 'https://www.kolable.com/',
+      web: "https://urfit.com.tw/",
       fb: 'https://www.facebook.com/kolable.cc',
     },
     {
+      found: "109年12月24日",
       index: 13,
       name: '寵物百分百股份有限公司',
       youtube: '6RiLhh3efTA',
@@ -907,15 +904,14 @@ const TEAMS = {
         'FOR YOU & THEM.',
         '由獸醫師創立的寵物複合企業，希望透過專業、紀律、熱情的精神守護寵物健康，期許每個毛孩都能得到最完善的照顧，帶給人們更多的歡笑與陪伴。',
       ],
-      product: [
-        '寵物百分百提供商品、醫療與諮詢等寵物相關服務，期許成為您的毛孩乾爹“獸醫爸爸”；今年預計在基地期間上市一款以上由獸醫師研製的貓咪保健罐頭，主要針對慢性腎臟病、術後保健、皮膚腸胃等常見健康狀況，希望能給毛孩更好的服務。 ',
-      ],
+      product: ["寵物照護一站式服務，涵蓋寵物商品零售、獸醫醫療及專業健康諮詢。"],
       tags: [0],
-      web: 'https://shop.pet100pa.com/',
+      web: "https://www.pet100pa.com/",
       fb: 'https://www.facebook.com/pet100percent',
       ig: 'https://www.instagram.com/pet100percent/',
     },
     {
+      hidden: true,
       index: 14,
       name: '攜你股份有限公司',
       youtube: 'mh8vOn0aqVo',
@@ -933,6 +929,7 @@ const TEAMS = {
   ],
   '112': [
     {
+      hidden: true,
       index: 0,
       name: 'archio',
       product: '建築產業檢驗雲端軟體',
@@ -950,6 +947,7 @@ const TEAMS = {
       resource: '我們渴望認識更多在營造、建築、室內設計及驗屋服務相關的產業朋友，藉此不斷優化我們的產品',
     },
     {
+      hidden: true,
       index: 1,
       name: 'Slimca',
       product: 'Slimca 薄型化系列產品',
@@ -967,6 +965,7 @@ const TEAMS = {
       imgs: 1
     },
     {
+      hidden: true,
       index: 2,
       name: '明日寵物',
       product: '寵物領養媒合平台',
@@ -1013,7 +1012,7 @@ const TEAMS = {
         '核心成員來自於理工背景，具備邏輯思維能力，期望透過科學資料佐證其市場產品，有鑒於逐漸成長的寵物市場及寬鬆的寵物食品法規，希望透過第三方公正客觀的檢驗及科學文獻,提供營養功能的完整性及安全性。期望突破傳統資訊不對稱的市場框架，營造互信的消費環境，致力與消費者一起守護毛孩的健康。',
       ],
       tags: [0],
-      web: 'https://www.meow-servant.com/',
+      web: "https://www.meow-servant.com/zh-TW",
       resource: '樂於分享科普知識的獸醫、國外寵物代理/通路商、有興趣開發寵物產品的產官學機構、國際貿易與零售經驗導師',
     },
     {
@@ -1029,10 +1028,11 @@ const TEAMS = {
         'Triuss 協助企業智慧轉型，營造人類與 AI 共同協作的全新模式，大幅提升效率、提高執行與決策品質，並將過程與產出成為持續累積的企業數據與知識資產，在競爭中成為產業領導者！',
       ],
       tags: [0],
-      web: 'https://www.tricuss.ai',
+      web: "https://www.tricuss.ai/zh-TW",
       resource: '商業合作、SaaS交流、政府相關資源、數位轉型與流程自動化商機',
     },
     {
+      hidden: true,
       index: 6,
       name: '立貝斯科技股份有限公司',
       product: 'App預約徒手按摩師到府服務',
@@ -1052,6 +1052,7 @@ const TEAMS = {
       resource: '創業資金、曝光機會，以及旅館或長照機構商業合作機會',
     },
     {
+      hidden: true,
       index: 7,
       name: '豆隊友咖啡有限公司',
       product: '咖啡訂閱平台',
@@ -1072,6 +1073,7 @@ const TEAMS = {
       resource: '天使投資人、國發基金等政府補助',
     },
     {
+      hidden: true,
       index: 8,
       name: '迅猛龍行銷有限公司',
       product: '內容與網紅行銷、社群數據分析',
@@ -1088,6 +1090,7 @@ const TEAMS = {
       resource: '品牌合作機會、數據平台產品開發資源',
     },
     {
+      hidden: true,
       index: 9,
       name: '第一排文創有限公司',
       product: '電視節目製作、Podcast商業整合、新媒體社群經營',
@@ -1105,6 +1108,7 @@ const TEAMS = {
       resource: '商業合作、節目IP化',
     },
     {
+      hidden: true,
       index: 10,
       name: '無條件科技股份有限公司',
       product: '法律服務軟體',
@@ -1145,7 +1149,7 @@ const TEAMS = {
       name: '夢想銀號科技股份有限公司',
       product: '新型態線上借貸媒合平台',
       stage: '新創企業',
-      found: '109年10月12日',
+      found: "109年12月10日",
       funding: '天使輪',
       youtube: 'TU0qV6MDlVI',
       section: [
@@ -1173,10 +1177,11 @@ const TEAMS = {
         '企業面對 ESG 轉型挑戰，實質上是對企業數位治理轉型的綜合挑戰，櫛構科技可以協助企業，提供精準、自動化的 AI 碳管理解決方案，做到真實洞察、真實減碳、真實轉型等「三真」，讓減碳不再是公關口號，而是提升企業韌性的共同願景。 除了隨手關燈，我們可以做更多。'
       ],
       tags: [0],
-      web: 'https://Combogic.com/',
+      web: "https://combogic.com/",
       resource: '合作企業用戶、資金挹注 ＆ 希望能在 ESG 有所著力的企業',
     },
     {
+      hidden: true,
       index: 14,
       name: '寵聯網科技股份有限公司',
       product: '飼主端｜寵物友善資訊整合 APP；店家端｜寵物服務實體店家 CRM',
@@ -1201,7 +1206,7 @@ const TEAMS = {
       name: '云思維有限公司',
       product: '人脈互動智慧化管理平台',
       stage: '新創企業',
-      found: '2023年12月27日',
+      found: "112年12月27日",
       funding: '天使輪',
       youtube: '9py9l3e8yPs',
       section: [
@@ -1230,10 +1235,11 @@ const TEAMS = {
         '核心團隊成員由創業姊妹馮鈺婷、馮鈺媛，及數位長龔立祺及技術團隊組成，分別主責業務企劃總管理及製作、數位營運，三位背景都有媒體業經驗，能從內容企劃、數位策略到影音製作一條龍幫客戶找到影音行銷的解方，尤其AI studio 的研發發展及全台影音人才庫的培育，加上數位資產的累積應用，我們致力探索「影視X科技=未來內容」的發展，幫助更多單位輕鬆迎向影音時代。'
       ],
       tags: [0],
-      web: 'https://www.cvo.com.tw',
+      web: "https://www.cvo.com.tw/",
       resource: '前期使用者(影音需求者)、AI工程師(全端)、合作夥伴(AI工具開發商.素材庫.影音製作團隊)'
     },
     {
+      hidden: true,
       index: 2,
       name: 'InTol AI Tech Group',
       product: 'AI軟件自測Apps、軟體測試平台、軟體設計QA 套裝服務',
@@ -1250,6 +1256,7 @@ const TEAMS = {
       resource: 'AI軟體人才、合作夥伴'
     },
     {
+      hidden: true,
       index: 3,
       name: '即美實驗室',
       product: '即期美妝保養品永續平台',
@@ -1268,6 +1275,7 @@ const TEAMS = {
       imgs: 1
     },
     {
+      hidden: true,
       index: 4,
       name: '不浪你玩',
       product: 'Ecojoy 應用程式-玩具共享方案',
@@ -1286,7 +1294,7 @@ const TEAMS = {
     },
     {
       index: 5,
-      name: '洰晟數位智慧整合行銷股份有限公司',
+      name: "洰晟永續科技股份有限公司",
       product: '農業物流暨碳足跡管理共享服務、碳資產管理',
       stage: '新創企業',
       found: '110年12月17日',
@@ -1298,7 +1306,7 @@ const TEAMS = {
         '目前核心團隊成員共有8位，皆有傳統農業、製造、服務以及軟體開發經驗，在ESG的領域上平均具有5年以上的實戰經驗，團隊曾參與SIIR計畫、荷蘭阿姆斯特丹發表等相關競賽，不僅獲獎且成果豐碩。對於農業碳足跡及服務創新研發計畫均有豐富的經驗，創辦人馮亦澤更擁有ISO14064、67、68、64-2、SBTi等相關訓練及經歷，同時為2024UNFCCC觀察員資格。洰晟期望透過建置碳數據資料庫衍生至碳盤查及碳足跡相關服務，以共享服務作為營運模式，拓展服務實現企業影響力，並且改善台灣產業現狀，提高產業及農業供應鏈的效率，並推動產業（農業）的綠色轉型，以目標性、科學化的方式竹縣實現減碳增益，促使產業碳中和，並邁向淨零目標。'
       ],
       tags: [0],
-      web: 'https://jusheng-dsim.com.tw/officialweb/frontend',
+      web: "https://www.instagram.com/p/DJInEZwNhoE/",
       resource: '投資人、企業合作機會、使用回饋',
     },
     {
@@ -1306,7 +1314,7 @@ const TEAMS = {
       name: '艾特鮮有限公司',
       product: '寵物食品智能推薦平台、寵物營養諮詢、食品配方設計',
       stage: '新創企業',
-      found: '110年5月12日登記成立',
+      found: "110年5月12日",
       funding: '種子輪',
       youtube: '7IpRCKTUed8',
       section: [
@@ -1315,10 +1323,11 @@ const TEAMS = {
         '目前團隊核心成員有2位，分別為營養師及寵物食品研發人員，並另外與資深獸醫師和IT 開發人員合作，每位成員都在其專業領域內富有經驗與專長。毛孩食研室將進一步加強技術創新，研發精確的營養演算法，為不同品種和營養需求的寵物提供最合適的食品配方，並根據市場反饋，不斷調整和改進營運策略，以確保能夠滿足客戶的需求和期望。'
       ],
       tags: [0],
-      web: 'https://www.nutritionpet.net',
+      web: "https://www.nutritionpet.net/",
       resource: '寵物同業人員合作',
     },
     {
+      hidden: true,
       index: 7,
       name: '酷卡科技股份有限公司',
       product: '卡片式 AI 協作平台',
@@ -1340,7 +1349,7 @@ const TEAMS = {
       name: '大漠水澤有限公司',
       product: 'instacare 照顧即時通',
       stage: '新創企業',
-      found: '111年6月14日登記成立',
+      found: "111年6月14日",
       funding: '天使輪',
       youtube: 'g0u8coexs-k',
       section: [
@@ -1349,7 +1358,7 @@ const TEAMS = {
         'Nurse Power，一起發揮護理師的力量。<br><br>我們的初衷僅是為護理師做一件事，隨著越來越多人的加入與參與，發現有越來越多的社會責任需要承擔。因此將持續發展與改善照顧者的需求，讓更多的人受益，並且探索其他能夠增加影響力的項目。'
       ],
       tags: [0],
-      web: 'https://www.instacare.com.tw',
+      web: "https://www.springdune.com/work/instacare/",
       resource: '企業衛教講座合作、社區發展相關協會',
     },
     {
@@ -1357,7 +1366,7 @@ const TEAMS = {
       name: '習慣健康國際股份有限公司',
       product: '健康醫學協作平台',
       stage: '新創企業',
-      found: '112年2月22日登記成立',
+      found: "112年3月6日",
       funding: 'Pre-A輪',
       youtube: 'WShLcXKIgKo',
       section: [
@@ -1368,7 +1377,7 @@ const TEAMS = {
         '預計2024年上半年完成系統建置，年底前在全台開辦30場教練培訓，培訓1000位可以完善到府教學服務的專業教練，更好地為客戶提供高品質的運動教練服務，幫助他們實現健康目標，改善生活質量。'
       ],
       tags: [0],
-      web: 'https://hobbystudio.com.tw',
+      web: "https://hobbystudio.com.tw/",
       resource: '商業開發、專案管理、財務相關專長夥伴、全國大健康醫療合作',
     },
     {
@@ -1376,7 +1385,7 @@ const TEAMS = {
       name: '新橋創想影像科技設計股份有限公司',
       product: 'IntroVista、3D動畫互動影像',
       stage: '新創企業',
-      found: '112年8月8日登記成立',
+      found: "112年8月8日",
       funding: '種子輪',
       youtube: 'I4A39b-qpRE',
       section: [
@@ -1385,7 +1394,7 @@ const TEAMS = {
         '新橋創想核心成員為資深動畫師、燈光合成師、技術工程師、木工水電等專業組成，在該行業均累積大量資源人脈與相關技術經驗，透過創新的VR空間規劃軟體多面向連結木工、室內設計、動畫、遊戲產業。創辦人期望用創意連結全世界，為大環境創造友善產業工具。'
       ],
       tags: [0],
-      web: 'https://bridgestudio.com.tw',
+      web: "https://introvista.ai/ZH",
       resource: '投資人、室內設計師、建材業者、品牌曝光',
     },
     {
@@ -1393,7 +1402,7 @@ const TEAMS = {
       name: '訊洲科技有限公司',
       product: 'OfferLand.cc 留學＆職涯一站式平台',
       stage: '新創企業',
-      found: '111年11月29日登記成立',
+      found: "111年11月29日",
       funding: '種子輪',
       youtube: 'UcAAbSndAKM',
       section: [
@@ -1402,10 +1411,11 @@ const TEAMS = {
         '團隊由三位 Co-founder 藍澔天 Jason、王郁仁 Kelvin、謝家翔 Vincent 組成，三人於台北市成功高中時參與同一社團、相知甚深，曾共同舉辦多場千人參與之活動、發表會。<br><br>藍澔天 Jason，CEO：畢業於諾丁漢大學國際商務管理系，並被美國哥倫比亞大學 MBA 提前錄取。擁有上海 VC 實習經驗、投身新媒體行業多年，經營自媒體-Jason 學長 (@jason_career) 深耕留學社群，於 Instagram 累積 9500+ 粉絲、經營 1000+ 人 Line 社群、且運營月流量破萬部落格 Jason學長。<br><br>王郁仁 Kelvin，COO：畢業於臺灣大學生物環境系統工程學系，期間積極參與台大多項創業領導學程課程，並且曾經在 Independent Study in Entrepreneurship 獲得卓越成積。於 Dell 擔任 Product Manager，協助產品設計生產等過程。為連續創業者，主要負責公司整體 BP 策劃、制定與執行，並結合軟體應用，消弭資訊落差讓更多學子能夠獲得更多國外經驗。專長為計畫執行與團隊領導、帶領 10+ 位實習生並負責 20+ 位客戶關係管理。<br><br>謝家翔 Vincent，CTO：目前為在校創業，就讀臺灣大學資訊管理學系大四。',
       ],
       tags: [0],
-      web: 'https://offerland.cc',
+      web: "https://offerland.cc/",
       resource: '異業合作、創業資金、創業導師',
     },
     {
+      hidden: true,
       index: 12,
       name: '群人行銷科技有限公司',
       product: 'KOLTech創作者行銷科技軍火庫',
@@ -1427,7 +1437,7 @@ const TEAMS = {
       name: '數位獵人科技股份有限公司',
       product: 'HuntByte獵才媒合平台',
       stage: '新創企業',
-      found: '111年10月3日登記成立',
+      found: "111年10月3日",
       funding: '種子輪',
       youtube: 'a8V3v4x38Hk',
       section: [
@@ -1440,6 +1450,7 @@ const TEAMS = {
       resource: '天使投資人、資源交換、企業合作',
     },
     {
+      hidden: true,
       index: 14,
       name: '樂享生活股份有限公司',
       product: 'Ridey-樂抵共乘APP',
@@ -1478,7 +1489,7 @@ const TEAMS = {
       name: '基準線版型設計工作室',
       product: '服裝3D打版打樣開發、服裝生產、企業制服3D設計規劃',
       stage: '新創企業',
-      found: '110年1月25日登記成立',
+      found: "110年1月25日",
       funding: '種子輪',
       youtube: 'yTH5MpSswIk',
       section: [
@@ -1491,6 +1502,7 @@ const TEAMS = {
       resource: '行銷資源互換、AI軟體工程師',
     },
     {
+      hidden: true,
       index: 17,
       name: '秀緯科技股份有限公司',
       product: '綠能永續減碳去中心化管理解決方案',
@@ -1514,7 +1526,7 @@ const TEAMS = {
       "name": "仰望星空有限公司",
       "product": "Magicfoto AI智慧拍照機—品牌主題式影像互動裝置",
       "stage": "新創企業",
-      "found": "113年11月5日",
+      "found": "113年11月05日",
       "funding": "種子輪",
       "section": [
         "仰望星空有限公司專注於導入 AI 拍照體驗解決方案，透過 Magicfoto AI智慧拍照機，結合風格化 AI 影像生成與品牌主題模板，協助活動主辦單位與場域方打造具吸引力的拍照互動內容。我們提供一站式影像體驗服務，現場即可拍照、生圖、列印與下載，提升品牌互動效果與社群擴散力。",
@@ -1542,6 +1554,7 @@ const TEAMS = {
       "resource": "品牌曝光、商業合作、資金投注、上游協力廠商"
     },
     {
+      hidden: true,
       "index": 2,
       "name": "青春不要痘",
       "product": "天然有機護膚產品-友善對待皮膚因痤瘡桿菌造成的問題",
@@ -1562,7 +1575,7 @@ const TEAMS = {
       "name": "增站運籌科技股份有限公司",
       "product": "智慧連鎖倉儲物流",
       "stage": "新創企業",
-      "found": "112年12月7日",
+      "found": "112年11月07日",
       "funding": "Pre-A輪",
       "section": [
         "JENJAN是一家革新物流科技新創公司，提供數位化整頓電商倉儲租賃方案、分裝揀包裝服務，並透過網紅媒合，提高電商客戶銷售營運效率。JENJAN提供低風險加盟倉儲創業方式，與加盟倉儲者一同解決電商貨主一再滿倉、找不到人員、出貨及收貨不順的問題，並專研全加盟智控倉管系統、物流平台系統，加速電商與倉儲之間合作效能。",
@@ -1618,7 +1631,7 @@ const TEAMS = {
         "我們的市場定位專注於中小企業的數位轉型需求，特別針對美業、零售業及餐飲業等面臨資源有限、管理效率低落及缺乏智能數據分析的挑戰。針對這些痛點，我們提供整合型解決方案，包括結合AI語言模型的 AI EDP，實現數據智能分析、客戶行為預測與自動化服務；mWeb 和 mSHOP 平台則提供高度靈活的網站管理與電子商務功能，支持 SEO 優化與多裝置響應設計，全面提升客戶體驗。解決方案涵蓋會員管理、預約系統與客戶關係管理，應用場景包含線上預約、促銷活動及物流追蹤，同時藉由 AI 應用實現智能客戶數據分析，優化業務決策。",
         "metabiz 的管理核心由三位在電商、行銷科技（MarTech）與 SaaS 平台領域深耕超過 13 年的專業創業者組成，具備從系統架構設計、營運策略規劃到企業數據應用的全方位實戰經驗。團隊成員曾歷任技術總經理、產品主管與商業開發主管等職務，擁有豐富的 B2B 解決方案導入與大型數位轉型項目實戰歷練。<br>我們致力於打造 中小企業最值得信賴的資料成長平台與 AI 應用夥伴，協助客戶有效整合 ERP、CRM、POS 等系統資料，打破數據孤島，提升營運效率與顧客終身價值。<br>metabiz 於2024年入選 NVIDIA Inception Program，並在 NVIDIA 建議與技術指導下開發 AI 工具，持續強化 AI 與企業資料整合平台（AI EDP）的整合能力，幫助企業加速邁向 AI 驅動的未來。"
       ],
-      "web": "https://metabiz.tw/",
+      "web": "https://metabiz.one/zh-tw?t=1767064614042",
       "youtube": "JP10HRPTbXw",
       "resource": "資金募資、異業合作、品牌曝光、客戶推薦"
     },
@@ -1639,6 +1652,7 @@ const TEAMS = {
       "resource": "商業合作、徵才"
     },
     {
+      hidden: true,
       "index": 8,
       "name": "泰倫科技有限公司",
       "product": "協助知識創作者打造品牌價值，展開多元事業",
@@ -1719,6 +1733,7 @@ const TEAMS = {
       "resource": "財務投資、策略投資與AI平台技術合作"
     },
     {
+      hidden: true,
       "index": 13,
       "assetIndex": 14,
       "name": "歐司開人工智慧股份有限公司",
@@ -1741,7 +1756,7 @@ const TEAMS = {
       "name": "全日罩健康股份有限公司",
       "product": "利用非藥物訓練課程減緩失智症",
       "stage": "新創企業",
-      "found": "110年10月01日",
+      "found": "110年10月1日",
       "funding": "種子輪",
       "section": [
         "全日罩團隊成員為醫事及健康照護背景所組成的專業團隊，為減缓失智症照護而帶來社會龐大的負擔，導入AI軟體設備，定期於社區據點透過遊戲化科技測驗服務，融入「提早發現、提早治療」的衛生教育概念，提供用戶簡便測試腦年齡的方式，並結合專業醫事人員及照護人士，成立專業非藥物訓練團隊。<br>提供企業和社區據點舉辦健康促進活動，並協助企業提供銀髮消費者的研究調查服務，以彙整其服務需求、服務情境和合理定價方案，以快速於市場中進行推廣；B2C則提供腦中風、失智症初期個案，由物理治療師、職能治療師和照顧服務員到府提供賦能服務。",
@@ -1770,6 +1785,7 @@ const TEAMS = {
       "resource": "合作夥伴、策略資源<br><p>開店趣致力打造全台最完整的實體開店生態系，現正招募以下合作資源，共同擴大市場影響力：<p>合作類型<ul style=padding-left:48px><li>餐飲科技廠商：POS、KDS、外送整合、智能設備等工具整合與導購合作。<li>房產公司／商場招商／商圈協會：物件媒合、招商聯推、區域開店合作計畫。<li>連鎖品牌商：品牌招商／說明會舉辦／講座合作／頂讓資源整合。<li>與開店主題相關的自媒體與社群經營者：內容共創、講座共辦、導流與聯名曝光。<li>策略投資人：具開店／創業／商圈／平台經營經驗者，共同拓展開店工具市場版圖。</ul><p>合作形式<ul style=padding-left:48px><li>導購分潤｜資源交換｜聯名講座與活動<li>投資合作｜平台整合｜內容與品牌共創</ul>"
     },
     {
+      hidden: true,
       "index": 16,
       "assetIndex": 17,
       "name": "廣聚股份有限公司",
