@@ -248,11 +248,12 @@ function initSpContent(team, year) {
     }
 
     if (i < contentImageCount) {
-      var imageName = hasNewContent ? `team_photo_${i + 1}.jpg` : `carousel${i + 2}.jpg`;
+      var imageIndex = hasNewContent && Array.isArray(team.imageOrder) ? team.imageOrder[i] - 1 : i;
+      var imageName = hasNewContent ? `team_photo_${imageIndex + 1}.jpg` : `carousel${i + 2}.jpg`;
       // 各年度統一交錯排列：有影片時先文後圖；無影片時先圖後文。
       var image = $('<img>')
         .attr('src', `./assets/images/${year}/${index}/${imageName}`)
-        .attr('alt', (team.imageAlts && team.imageAlts[i]) || `${team.name} 產品或團隊介紹圖片 ${i + 1}`)
+        .attr('alt', (team.imageAlts && team.imageAlts[imageIndex]) || `${team.name} 產品或團隊介紹圖片 ${i + 1}`)
         .attr('onerror', 'this.src="./assets/images/sme.jpg"')
         .css('margin-bottom', '16px')
         .css('width', '100%')
