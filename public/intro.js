@@ -249,7 +249,7 @@ function initSpContent(team, year) {
 
     if (i < contentImageCount) {
       var imageName = hasNewContent ? `team_photo_${i + 1}.jpg` : `carousel${i + 2}.jpg`;
-      // 舊年度以影片縮圖作第一張圖：影片、首段文字、內容圖、其餘文字。
+      // 各年度統一交錯排列：有影片時先文後圖；無影片時先圖後文。
       var image = $('<img>')
         .attr('src', `./assets/images/${year}/${index}/${imageName}`)
         .attr('alt', (team.imageAlts && team.imageAlts[i]) || `${team.name} 產品或團隊介紹圖片 ${i + 1}`)
@@ -258,7 +258,7 @@ function initSpContent(team, year) {
         .css('width', '100%')
         .css('aspect-ratio', 'auto')
         .css('object-fit', 'cover');
-      if (legacy && team.youtube) {
+      if (team.youtube) {
         image.css({ marginTop: '16px', marginBottom: 0 }).appendTo(block);
       } else {
         image.insertBefore(description);
