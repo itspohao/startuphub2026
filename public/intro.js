@@ -241,7 +241,10 @@ function initSpContent(team, year) {
     if (hasNewContent) {
       description.html(text);
     } else {
-      description.text(text);
+      // 舊年度內文保留逐行呈現，但不在前言或條列之間額外空行；原始資料不變。
+      var displayText = legacy ? text.replace(/\r\n?/g, '\n').replace(/\n(?:[ \t]*\n)+/g, '\n') : text;
+      description.text(displayText);
+      if (legacy && text.includes('\n')) description.css('white-space', 'pre-line');
     }
 
     if (i < contentImageCount) {
