@@ -222,7 +222,7 @@ html {
 }
 
 .team-detail-section.ends-with-text + .team-detail-section.text-only {
-  margin-top: 0;
+  margin-top: 24px;
 }
 
 .team-description {
@@ -243,6 +243,10 @@ html {
 .team-description h5,
 .team-description h6 {
   margin: 0;
+}
+
+.team-description > p + p {
+  margin-top: 24px;
 }
 
 .team-description ul,
