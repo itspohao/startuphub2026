@@ -249,6 +249,13 @@ html {
   margin-top: 24px;
 }
 
+@media only screen and (min-width: 768px) {
+  .detail .team-description > p {
+    text-align: justify;
+    text-align-last: left;
+  }
+}
+
 .team-description ul,
 .team-description ol {
   padding: 0 0 0 1.5em;
