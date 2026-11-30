@@ -216,7 +216,104 @@ html {
   letter-spacing: 2px;
 }
 
+.team-detail-section {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.team-detail-section.ends-with-text + .team-detail-section.text-only {
+  margin-top: 0;
+}
+
+.team-description {
+  min-width: 0;
+  text-align: left;
+  font-size: 1.2rem;
+  line-height: 35px;
+  overflow-wrap: anywhere;
+}
+
+.team-description p,
+.team-description ul,
+.team-description ol,
+.team-description li,
+.team-description h2,
+.team-description h3,
+.team-description h4,
+.team-description h5,
+.team-description h6 {
+  margin: 0;
+}
+
+.team-description ul,
+.team-description ol {
+  padding: 0 0 0 1.5em;
+}
+
+.team-description li {
+  padding: 0;
+}
+
+.team-description h2,
+.team-description h3,
+.team-description h4,
+.team-description h5,
+.team-description h6 {
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+}
+
+.team-resource-row {
+  display: flex;
+  align-items: flex-start;
+  line-height: 35px;
+}
+
+.team-resource-label {
+  flex-shrink: 0;
+}
+
 /* owl-carousel 客製化 */
+
+#carousel_list {
+  width: 100%;
+  min-width: 0;
+  flex: 0 0 100%;
+}
+
+#carousel_list .owl-stage-outer {
+  width: 100%;
+  overflow: hidden;
+}
+
+#carousel_list .owl-stage {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+#carousel_list .owl-stage > .owl-item {
+  display: flex;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+#carousel_list .our-team,
+#team-list .our-team {
+  width: 100%;
+}
+
+#team-list > .row > [class*='col-'] {
+  display: flex;
+}
+
+#carousel_list .our-team .title {
+  overflow-wrap: anywhere;
+}
+
+#carousel_list .our-team:focus-visible {
+  outline-offset: -3px;
+}
 
 .owl-item > img {
   width: 200px;
@@ -294,6 +391,7 @@ html {
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.4;
+  min-height: 2.8em;
   margin: 0;
   text-transform: none;
 }

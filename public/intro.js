@@ -163,15 +163,128 @@ function formatTeamValue(value, fallback) {
   return value || fallback;
 }
 
-function appendTeamInfo(container, label, value, fallback) {
+function formatTeamInfoValue(value) {
+  var missingValues = ['', '未提供', '未填寫', '未填', '暫無', '建置中', '尚未登記', '未登記', 'N/A', 'NA', '無', '無資料', '不適用', '-', '--', '—', '–', '－'];
+  return (Array.isArray(value) ? value : [value])
+    .map(item => item === null || item === undefined ? '' : String(item).trim())
+    .filter(item => !missingValues.includes(item.replace(/\s/g, '').replace(/[。．.:：]+$/g, '').toUpperCase()))
+    .join('、');
+}
+
+function appendTeamInfo(container, label, value) {
+  var text = formatTeamInfoValue(value);
+  if (!text) return;
+  if (label === '登記時間') {
+    text = text.replace(/^(\d{2,3})年(\d{1,2})月(?:(\d{1,2})日)?$/, function (_, year, month, day) {
+      return `${year}年${Number(month)}月${day === undefined ? '' : `${Number(day)}日`}`;
+    });
+  } else if (label === '募資階段') {
+    text = text.replace(/^Pre\s*-\s*seed$/i, 'Pre-Seed')
+      .replace(/^Pre\s*-\s*A\s*輪$/i, 'Pre-A輪')
+      .replace(/^3F\s*[（(]\s*Family\s*、\s*Friend\s*、\s*Fool\s*[）)]$/i, '3F（Family、Friend、Fool）');
+  }
   $('<div>')
-    .text(`${label}：${formatTeamValue(value, fallback)}`)
+    .text(`${label}：${text}`)
     .appendTo(container);
 }
 
+// 統一呈現層的段落與條列；原始資料、文字、強調及連結維持不變。
+function normalizeTeamDescription(element, plainText) {
+  var output = document.createDocumentFragment();
+  var paragraph;
+  var inlineCopies;
+  function flushParagraph() {
+    if (paragraph && paragraph.textContent.trim()) output.appendChild(paragraph);
+    paragraph = null;
+    inlineCopies = new Map();
+  }
+  function appendText(text, ancestors) {
+    if (!text) return;
+    if (!paragraph) paragraph = document.createElement('p');
+    var parent = paragraph;
+    ancestors.forEach(function (original) {
+      if (!inlineCopies.has(original)) {
+        var copy = original.cloneNode(false);
+        parent.appendChild(copy);
+        inlineCopies.set(original, copy);
+      }
+      parent = inlineCopies.get(original);
+    });
+    parent.appendChild(document.createTextNode(text));
+  }
+  function appendInline(node, ancestors) {
+    if (node.nodeType === 3) {
+      var lines = plainText ? node.textContent.split(/\r\n?|\n/) : [node.textContent];
+      lines.forEach(function (line, index) {
+        if (index) flushParagraph();
+        appendText(line, ancestors);
+      });
+    } else if (node.nodeType === 1) {
+      if (node.tagName === 'BR') {
+        flushParagraph();
+      } else {
+        Array.from(node.childNodes).forEach(child => appendInline(child, ancestors.concat(node)));
+      }
+    }
+  }
+  flushParagraph();
+  Array.from(element.childNodes).forEach(function (node) {
+    if (node.nodeType === 1 && node.tagName === 'P') {
+      flushParagraph();
+      Array.from(node.childNodes).forEach(child => appendInline(child, []));
+      flushParagraph();
+    } else if (node.nodeType === 1 && /^(UL|OL|H[2-6])$/.test(node.tagName)) {
+      flushParagraph();
+      output.appendChild(node);
+    } else {
+      appendInline(node, []);
+    }
+  });
+  flushParagraph();
+  element.replaceChildren(output);
+
+  var list = null;
+  Array.from(element.children).forEach(function (child) {
+    var match = child.tagName === 'P' && child.textContent.match(/^\s*(?:([●•▪◦])\s*|(\d{1,2})[.)、）](?!\d)\s*)(?=\S)/);
+    if (!match) {
+      list = null;
+      return;
+    }
+    var ordered = match[2] !== undefined;
+    var tag = ordered ? 'OL' : 'UL';
+    if (!list || list.tagName !== tag) {
+      list = document.createElement(tag.toLowerCase());
+      if (ordered) list.start = Number(match[2]);
+      element.insertBefore(list, child);
+    }
+    var item = document.createElement('li');
+    if (ordered) item.value = Number(match[2]);
+    // 保留原條列符號，便於內容完整性檢查；畫面由語意化清單顯示符號。
+    item.dataset.originalListPrefix = match[0];
+    var remaining = match[0].length;
+    var walker = document.createTreeWalker(child, NodeFilter.SHOW_TEXT);
+    var textNode;
+    while (remaining && (textNode = walker.nextNode())) {
+      var removed = Math.min(remaining, textNode.textContent.length);
+      textNode.textContent = textNode.textContent.slice(removed);
+      remaining -= removed;
+    }
+    item.append.apply(item, Array.from(child.childNodes));
+    list.appendChild(item);
+    child.remove();
+  });
+  element.querySelectorAll('p, ul, ol, li, h2, h3, h4, h5, h6').forEach(function (node) {
+    node.style.removeProperty('margin');
+    node.style.removeProperty('padding');
+    ['top', 'right', 'bottom', 'left'].forEach(function (side) {
+      node.style.removeProperty(`margin-${side}`);
+      node.style.removeProperty(`padding-${side}`);
+    });
+    if (node.tagName === 'P' && !node.textContent.trim()) node.remove();
+  });
+}
+
 function initSpContent(team, year) {
-  var legacy = Number(year) >= 108 && Number(year) <= 111;
-  var hasValue = value => !['', '未提供', '建置中', '暫無'].includes(String(formatTeamValue(value, '')).trim());
   var index = team.assetIndex !== undefined ? team.assetIndex : team.index;
   var hasNewContent = Array.isArray(team.section);
   var coverImage = hasNewContent ? 'cover.jpg' : 'carousel1.jpg';
@@ -211,41 +324,37 @@ function initSpContent(team, year) {
     .appendTo(cover);
 
   var intro = $('.intro');
-  appendTeamInfo(intro, '團隊名稱', team.name, '未提供');
+  appendTeamInfo(intro, '團隊名稱', team.name);
   if (team.tagline) {
-    appendTeamInfo(intro, '一句話形容自己', team.tagline, '');
+    appendTeamInfo(intro, '一句話形容自己', team.tagline);
   }
-  if (!legacy) appendTeamInfo(intro, '產品服務', team.product, '未提供');
-  if (!legacy || hasValue(team.stage)) appendTeamInfo(intro, '發展階段', team.stage, '未提供');
-  if (!legacy || hasValue(team.found)) appendTeamInfo(intro, '登記時間', team.found, '未提供');
-  if (legacy && hasValue(team.product)) appendTeamInfo(intro, '產品服務', team.product, '未提供');
-  if (!legacy || hasValue(team.funding)) appendTeamInfo(intro, '募資階段', team.funding, '未提供');
+  appendTeamInfo(intro, '產品服務', team.product);
+  appendTeamInfo(intro, '發展階段', team.stage);
+  appendTeamInfo(intro, '登記時間', team.found);
+  appendTeamInfo(intro, '募資階段', team.funding);
   intro.addClass('label-text');
 
   var detail = $('.detail');
   detailTexts.forEach((text, i) => {
     var block = $('<div>')
-      .css('margin-top', '24px')
-      .css('text-align', 'center')
+      .addClass('team-detail-section')
       .appendTo(detail);
     $('<h2>')
       .addClass('sr-only')
       .text((team.sectionTitles && team.sectionTitles[i]) || sectionTitles[i] || '補充資訊')
       .appendTo(block);
     var description = $('<div>')
-      .css('text-align', 'left')
-      .css('line-height', '35px')
-      .css('font-size', '1.2rem')
+      .addClass('team-description')
       .appendTo(block);
 
     if (hasNewContent) {
       description.html(text);
     } else {
-      // 舊年度內文保留逐行呈現，但不在前言或條列之間額外空行；原始資料不變。
-      var displayText = legacy ? text.replace(/\r\n?/g, '\n').replace(/\n(?:[ \t]*\n)+/g, '\n') : text;
-      description.text(displayText);
-      if (legacy && text.includes('\n')) description.css('white-space', 'pre-line');
+      description.text(text);
     }
+    normalizeTeamDescription(description[0], !hasNewContent);
+    block.addClass(team.youtube && i < contentImageCount ? 'ends-with-image' : 'ends-with-text');
+    if (i >= contentImageCount) block.addClass('text-only');
 
     if (i < contentImageCount) {
       var imageIndex = hasNewContent && Array.isArray(team.imageOrder) ? team.imageOrder[i] - 1 : i;
@@ -268,24 +377,19 @@ function initSpContent(team, year) {
   });
 
   var remark = $('.remark').addClass('label-text');
-  if (legacy ? hasValue(team.web) : team.web) {
-    appendTeamLink(remark, team, '官方網站', team.web);
-  } else if (!legacy) {
-    $('<div>').text('官方網站：建置中').appendTo(remark);
+  [['官方網站', team.web], ['Facebook 官方頁面', team.fb], ['Instagram 官方頁面', team.ig], ['Podcast', team.podcast]]
+    .forEach(function (entry) {
+      var url = formatTeamInfoValue(entry[1]);
+      if (url) appendTeamLink(remark, team, entry[0], url);
+    });
+
+  var resource = formatTeamInfoValue(team.resource);
+  if (resource) {
+    var row = $('<div>').addClass('team-resource-row').appendTo(remark);
+    $('<div>').addClass('team-resource-label').text('徵求資源：').appendTo(row);
+    var resourceContent = $('<div>').addClass('team-description team-resource-content').html(resource).appendTo(row);
+    normalizeTeamDescription(resourceContent[0], false);
   }
-  if (team.fb) appendTeamLink(remark, team, 'Facebook 官方頁面', team.fb);
-  if (team.ig) appendTeamLink(remark, team, 'Instagram 官方頁面', team.ig);
-  if (team.podcast) appendTeamLink(remark, team, 'Podcast', team.podcast);
-
-  var resource = formatTeamValue(team.resource, '暫無');
-  if (legacy && !hasValue(resource)) return;
-
-  $('<div>')
-    .css({ display: 'flex' })
-    .html(
-      `<div style='white-space: nowrap;'>徵求資源：</div><div>${resource}</div>`
-    )
-    .appendTo(remark);
 }
 
 $(document).ready(function () {
