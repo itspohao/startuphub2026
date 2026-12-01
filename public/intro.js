@@ -29,7 +29,7 @@ function usesTextVideoLink(videoId) {
   return ['fJ9ftUHCHGU', 'GwErp4NmqrU'].includes(videoId);
 }
 
-function createYouTubeLink(videoId, title, year) {
+function createYouTubeLink(videoId, title, year, thumbnailPath) {
   var skipPlaceholder = String(year) === '109';
   var encodedVideoId = encodeURIComponent(videoId);
   var thumbnailSources = [
@@ -37,6 +37,8 @@ function createYouTubeLink(videoId, title, year) {
     `https://img.youtube.com/vi/${encodedVideoId}/sddefault.jpg`,
     `https://img.youtube.com/vi/${encodedVideoId}/hqdefault.jpg`,
   ];
+  // 優先使用團隊提供的原尺寸縮圖；檔案載入失敗時仍保留 YouTube 縮圖備援。
+  if (thumbnailPath) thumbnailSources.unshift(thumbnailPath);
   var thumbnailIndex = 0;
   var link = $('<a>')
     .addClass('youtube-link-card')
@@ -71,6 +73,9 @@ function createYouTubeLink(videoId, title, year) {
         this.src = './assets/images/sme.jpg';
       }
     });
+  if (thumbnailPath) {
+    thumbnail.attr({ width: 1920, height: 1080, loading: 'lazy', decoding: 'async' });
+  }
   $('<span>').addClass('youtube-thumbnail').append(thumbnail).appendTo(link);
   $('<span>').addClass('youtube-link-title').text(title).appendTo(link);
   thumbnail.attr('src', thumbnailSources[thumbnailIndex]);
@@ -287,7 +292,7 @@ function normalizeTeamDescription(element, plainText) {
 function initSpContent(team, year) {
   var index = team.assetIndex !== undefined ? team.assetIndex : team.index;
   var hasNewContent = Array.isArray(team.section);
-  var coverImage = hasNewContent ? 'cover.jpg' : 'carousel1.jpg';
+  var coverImage = team.coverImage || (hasNewContent ? 'cover.jpg' : 'carousel1.jpg');
   var detailTexts = hasNewContent ? team.section : team.intro || [];
   var imageCount = hasNewContent ? ('imgs' in team ? team.imgs : 2) : 2;
   // 舊年度以 carousel1.jpg 作為封面，內容圖片從 carousel2.jpg 起算，避免重複顯示封面。
@@ -299,12 +304,14 @@ function initSpContent(team, year) {
 
   if (team.youtube) {
     var vid = $('#sp-content-vid');
-    if (String(year) === '109') {
+    if (String(year) === '109' || String(year) === '115') {
+      // 卡片本身提供 16:9 縮圖；自然高度可容納手機版常駐顯示的影片標題。
       vid.css('margin-bottom', '30px');
     } else if (!usesTextVideoLink(team.youtube)) {
       vid.addClass('video');
     }
-    createYouTubeLink(team.youtube, `觀看${team.name}團隊介紹影片`, year).appendTo(vid);
+    var thumbnailPath = team.youtubeThumbnail ? `./assets/images/${year}/${index}/${team.youtubeThumbnail}` : undefined;
+    createYouTubeLink(team.youtube, `觀看${team.name}團隊介紹影片`, year, thumbnailPath).appendTo(vid);
   }
 
   var cover = $('.cover-photo');
@@ -358,7 +365,9 @@ function initSpContent(team, year) {
 
     if (i < contentImageCount) {
       var imageIndex = hasNewContent && Array.isArray(team.imageOrder) ? team.imageOrder[i] - 1 : i;
-      var imageName = hasNewContent ? `team_photo_${imageIndex + 1}.jpg` : `carousel${i + 2}.jpg`;
+      var imageName = hasNewContent && Array.isArray(team.contentImages)
+        ? team.contentImages[i]
+        : hasNewContent ? `team_photo_${imageIndex + 1}.jpg` : `carousel${i + 2}.jpg`;
       // 各年度統一交錯排列：有影片時先文後圖；無影片時先圖後文。
       var image = $('<img>')
         .attr('src', `./assets/images/${year}/${index}/${imageName}`)

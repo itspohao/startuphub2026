@@ -1870,6 +1870,8 @@ const TEAMS = {
   {
     index: 3,
     name: '吉格線股份有限公司',
+    "youtube": "Zx53Jt55g50",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'AI、AI Agent、虛擬數位人及 AR／MR／XR 技術整合',
     stage: '新創企業',
     found: '113年2月19日',
@@ -1887,6 +1889,8 @@ const TEAMS = {
   {
     index: 4,
     name: '對的人股份有限公司',
+    "youtube": "4Zm2x1NFd5U",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'Right One 真實見面認識新朋友與生活體驗平台',
     stage: "新創企業",
     found: "114年10月30日",
@@ -1904,6 +1908,8 @@ const TEAMS = {
   {
     index: 5,
     name: '康科科技有限公司',
+    "youtube": "z0iI4SH9viA",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: '模組化電動滑板車、輪椅外掛模組',
     stage: "新創企業",
     found: '112年11月1日',
@@ -1921,9 +1927,11 @@ const TEAMS = {
   {
     index: 6,
     name: '新競雲智能股份有限公司',
+    "youtube": "wLMNO8Ihg60",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'RaceGo 競賽咖：賽事報名管理與贊助合作、線上線下運動廣告、賽事主承辦與運動經紀。',
     stage: "新創企業",
-    found: "115年12月12日",
+    found: "114年12月12日",
     funding: '種子輪',
     imageSource: '由數位時代-Meet創業小聚、新競雲智能股份有限公司提供',
     imgs: 2,
@@ -1956,9 +1964,10 @@ const TEAMS = {
   {
     index: 8,
     name: '水芯實驗室',
+    "youtube": "9Q5hI31kCL4",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'BlueDot 智慧水域防護網，整合個人定位裝置、LoRa Mesh 通訊節點與後端管理平台。',
-    stage: "新創企業",
-    found: "114年12月",
+    stage: "新創團隊",
     funding: '3F ( Family、Friend、Fool )',
     imgs: 2,
     section: [
@@ -1973,6 +1982,8 @@ const TEAMS = {
   {
     index: 9,
     name: '科妍企業有限公司',
+    "youtube": "3rjDeK5Yxfk",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'LED藝術亮化工程(LED神轎燈光)、電子資訊看板、電子開路鼓、電子鞭炮機、控制系統設計、顯示器解決方案。',
     stage: "新創企業",
     found: "114年4月14日",
@@ -2024,6 +2035,8 @@ const TEAMS = {
   {
     index: 12,
     name: '賽諾運算有限公司',
+    "youtube": "zzR6ArVnTd8",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'X.Neurons AI 智慧運算平台，整合工業設備資料採集、時序資料管理、AI 模型與智慧控制。',
     stage: "新創企業",
     found: "114年3月14日",
@@ -2041,6 +2054,8 @@ const TEAMS = {
   {
     index: 13,
     name: '鑫玉全有限公司',
+    "youtube": "p0neBGETFPc",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'KMOS 五金產業專用 ERP、傳統五金數位轉型服務，以及建材五金與金屬製品銷售配送。',
     stage: "新創企業",
     found: '113年5月30日',
@@ -2058,7 +2073,8 @@ const TEAMS = {
   {
     index: 14,
     name: '優時科技有限公司',
-    tagline: 'AI 鋼筋料單與現場查驗的自動化夥伴',
+    "youtube": "8K9-_g7ZIwc",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'SetTime AI 營建查驗平台：鋼筋料單自動生成、AI 影像鋼筋查驗、AR 現場施工指引（開發中）。',
     stage: "新創企業",
     found: "114年8月5日",
@@ -2076,7 +2092,6 @@ const TEAMS = {
   {
     index: 15,
     name: '羅衛科技有限公司',
-    tagline: '為影視產業打造資料管理解決方案',
     product: 'AI 影音資產管理系統。',
     stage: '新創企業',
     found: '114年11月27日',
@@ -2094,7 +2109,6 @@ const TEAMS = {
   {
     index: 16,
     name: '挑戰無限人生有限公司',
-    tagline: '毛孩健康記錄的隨身夥伴',
     product: 'FurNote 毛孩健康記錄 App、用藥與回診提醒、健康報告 PDF、家庭共享訂閱服務。',
     stage: '新創企業',
     found: '114年5月29日',
@@ -2112,7 +2126,6 @@ const TEAMS = {
   {
     index: 17,
     name: '金曜生技有限公司',
-    tagline: '洞察技術起點，讓精準醫療不再複雜。',
     product: '醫療檢測及智慧醫材產品經銷、生技醫療顧問。',
     stage: '新創企業',
     found: "115年7月1日",
@@ -2130,6 +2143,8 @@ const TEAMS = {
   {
     index: 18,
     name: '夥搭啦科技有限公司',
+    "youtube": "G4Ok8X4YgkY",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'HODALA 是一個創作者人力資料庫，讓品牌找創作者像交友一樣簡單。',
     stage: "新創企業",
     found: "114年10月15日",
@@ -2147,6 +2162,8 @@ const TEAMS = {
   {
     index: 19,
     name: '伊索斯科技有限公司',
+    "youtube": "3jnxIswakLo",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: '企業 AI 營運解決方案、Otlex AI 搜尋優化平台，以及 AI 網站開發方案。',
     stage: '新創企業',
     found: "114年8月26日",
@@ -2164,7 +2181,6 @@ const TEAMS = {
   {
     index: 20,
     name: '安心健康股份有限公司',
-    tagline: '我們是心理健康領域的後勤與轉化者，透過資源管理平台賦能諮商所、並將專業轉化為輕量工具，讓心理照顧成為人人可及的日常生活方式。',
     product: '旗下諮商所資源管理平台、生活化心理健康產品與服務、職場心理健康。',
     stage: '新創企業',
     found: '113年11月15日',
@@ -2172,9 +2188,9 @@ const TEAMS = {
     imageSource: '由安心健康提供',
     imgs: 2,
     section: [
-      '安心健康打造「AI 驅動的心理健康生態系」，結合中央後勤維運、AI 技術與生活化服務，重塑心理照顧體驗。<br><br>對內，為旗下諮商所導入後勤自動化與 AI 輔助系統，自動處理個案追蹤與行政排程，大幅減輕行政負擔，讓心理師能專注於臨床照顧；<br><br>對外，開發 AI 心理陪伴與推廣職場心理健康，提供全天候情緒覺察與個人化心理保健建議，打造從日常預防、數位陪伴到專業諮商的全路徑身心健康網。',
-      '安心健康切入解決產業與市場的兩大痛點：一是「諮商所成本高且資源分散」：獨立諮商所面臨行政、行銷與培訓負擔。透過中央後勤與自動化排程共享資源，顯著降低單所營運成本。二是「心理服務門檻高」：大眾常受限於社會標籤、時間與費用。藉由 AI 陪伴與自我探索產品打破實體限制，讓專業支持成為低門檻的日常保健。',
-      '<strong>團隊介紹</strong><br><br><strong>安心健康</strong>由具備臨床實務與經營管理背景的跨領域團隊所組成，完美結合心理專業與企業運營能力：<br><br>● <strong>創辦人暨執行長：</strong>具備多年臨床心理師執照與醫療院所服務經驗，並於台大進修經營管理，深諳諮商現場痛點與連鎖機構營運架構。<br><br>● <strong>臨床與督導專家團隊：</strong>集合專業心理師與跨機構督導資源，建立標準化個案照護與繼續教育體系，確保服務品質與專業倫理。<br><br>● <strong>營運與數位行銷團隊：</strong>負責中央後勤自動化系統建置、品牌聯合行銷與企業 EAP 方案開發，推動心理健康服務全面生活化。'
+      "安心健康打造「AI 驅動的心理健康生態系」，結合中央後勤維運、AI 技術與生活化服務，重塑心理照顧體驗。<br><br>對內，為旗下諮商所導入後勤自動化與 AI 輔助系統，自動處理個案追蹤與行政排程，大幅減輕行政負擔，讓心理師能專注於臨床照顧；對外，開發 AI 心理陪伴與推廣職場心理健康，提供全天候情緒覺察與個人化心理保健建議，打造從日常預防、數位陪伴到專業諮商的全路徑身心健康網。",
+      "安心健康切入解決產業與市場的兩大痛點：一是「諮商所成本高且資源分散」：獨立諮商所面臨行政、行銷與培訓負擔。透過中央後勤與自動化排程共享資源，顯著降低單所營運成本。二是「心理服務門檻高」：大眾常受限於社會標籤、時間與費用。藉由 AI 陪伴與自我探索產品打破實體限制，讓專業支持成為低門檻的日常保健。",
+      "安心健康由具備臨床實務與經營管理背景的跨領域團隊所組成，完美結合心理專業與企業運營能力：<br><br>● 創辦人暨執行長：具備多年臨床心理師執照與醫療院所服務經驗，並於台大進修經營管理，深諳諮商現場痛點與連鎖機構營運架構。<br><br>● 臨床與督導專家團隊：集合專業心理師與跨機構督導資源，建立標準化個案照護與繼續教育體系，確保服務品質與專業倫理。<br><br>● 營運與數位行銷團隊：負責中央後勤自動化系統建置、品牌聯合行銷與企業 EAP 方案開發，推動心理健康服務全面生活化。"
     ],
     web: 'https://goodcare.vip',
     resource: '企業客戶與 HR 夥伴、策略投資人與天使資金。',
@@ -2183,7 +2199,8 @@ const TEAMS = {
   {
     index: 21,
     name: '鈦溪科技股份有限公司',
-    tagline: 'saidtrack 最專業的AI 銷售會議助手',
+    "youtube": "8bVAWJHTjJY",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: '即時對話智能引擎（Real-time Conversation Intelligence）',
     stage: "新創企業",
     found: "114年10月31日",
@@ -2201,6 +2218,8 @@ const TEAMS = {
   {
     index: 22,
     name: '睿非科技股份有限公司',
+    "youtube": "WqW75B4c5sE",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'Edge AI 軟硬整合服務、傳統 SaaS 後台管理系統與各式前後端開發。',
     stage: '新創企業',
     found: "115年1月9日",
@@ -2218,7 +2237,8 @@ const TEAMS = {
   {
     index: 23,
     name: '愛動智能有限公司',
-    tagline: 'SwingGPT 是一款 AI 高爾夫教練 App，透過手機鏡頭分析揮桿，並以即時語音提供簡單、直覺且個人化的練習建議。',
+    "youtube": "PMYErbY5D5s",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: 'SwingGPT：AI 高爾夫教練行動應用程式。',
     stage: "新創企業",
     found: "115年8月5日",
@@ -2236,7 +2256,6 @@ const TEAMS = {
   {
     index: 24,
     name: '菓漾網路科技股份有限公司',
-    tagline: '菓漾讓你產品熱銷通路為王',
     product: '通路代操上架。',
     stage: "新創企業",
     found: '111年3月22日',
@@ -2254,7 +2273,6 @@ const TEAMS = {
   {
     index: 25,
     name: 'Diregen',
-    tagline: 'AI 驅動，讓軟體開發更簡單',
     product: 'AI 軟體開發與應用生成平台。',
     stage: "新創團隊",
     found: '尚未登記',
@@ -2272,7 +2290,8 @@ const TEAMS = {
   {
     index: 26,
     name: '全犬股份有限公司',
-    tagline: '讓人和狗都被溫柔地接住',
+    "youtube": "TeFZpVXO6AA",
+    "youtubeThumbnail": "video-thumbnail.png",
     product: '到府一對一狗狗行為訓練、幼犬團體班與主題課程、線上課程、寵物選品。',
     stage: "新創企業",
     found: "110年7月28日",
@@ -2290,7 +2309,6 @@ const TEAMS = {
   {
     index: 27,
     name: '咪咪科技有限公司',
-    tagline: '以 AI 串連診間與家庭，打造可追蹤的醫病雙向照護平台',
     product: '回癒 Redamancy 醫病雙向互動管理平台：提供預約、排班、病患與病歷管理、訊息、居家任務與回饋追蹤、AI 輔助整理及儀表板等模組化服務。',
     stage: "新創企業",
     found: "115年3月26日",
@@ -2308,7 +2326,6 @@ const TEAMS = {
   {
     "index": 28,
     "name": "硯守實業有限公司",
-    "tagline": "我們以「守護幸福」為初心，整合安全、防災與生存產品，讓每個人都能從容應對風險，守護自己與所愛的人。",
     "product": "城市通勤包、車用破窗器。",
     "stage": "新創企業",
     "found": "115年3月26日",
@@ -2332,7 +2349,6 @@ const TEAMS = {
   {
     "index": 29,
     "name": "Runway 運動隨行",
-    "tagline": "一站式運動教練媒合平台",
     "product": "提供各項運動教練媒合、課程諮詢、教練介紹、課程報價、預約安排與學員需求收集服務。",
     "stage": "新創企業",
     "found": "尚未登記",
@@ -2355,7 +2371,8 @@ const TEAMS = {
   {
     "index": 30,
     "name": "帆益科技教育股份有限公司",
-    "tagline": "從代工量產到產線導入，讓光固化 3D 列印真正走進應用場景",
+    "youtube": "kWbb_fjb6Hc",
+    "youtubeThumbnail": "video-thumbnail.png",
     "product": "DLP 光固化 3D 列印設備與控制軟體、精密零件列印量產、產線導入服務",
     "stage": "新創企業",
     "found": "109年4月30日",
@@ -2378,7 +2395,8 @@ const TEAMS = {
   {
     "index": 31,
     "name": "萬物智通系統工程行",
-    "tagline": "智慧路口無線號誌AI車禍預警解決方案",
+    "youtube": "eXat6AOSQd8",
+    "youtubeThumbnail": "video-thumbnail.png",
     "product": "AI號誌攝影機、AI淨零零車禍聰明號誌",
     "stage": "新創企業",
     "found": "113年9月13日",
@@ -2401,7 +2419,6 @@ const TEAMS = {
   {
     "index": 32,
     "name": "上丘智能有限公司",
-    "tagline": "用科技珍藏生命的每一刻，以數位化系統減輕長照機構負擔，打造有溫度的智慧照護生態系",
     "product": "(1) 長者AI心理陪伴平台 (SioLien相連智能) (2) 長照服務管理數位化 (CMS長照服務管理系統) (3) 數位永生領域 (記憶永恆應用平台)。",
     "stage": "新創企業",
     "found": "113年9月10日",
@@ -2423,7 +2440,9 @@ const TEAMS = {
   },
   {
     "index": 33,
-    "name": "智積科技有限公司",
+    "name": "智積科技股份有限公司",
+    "youtube": "GdIo6gs8NxI",
+    "youtubeThumbnail": "video-thumbnail.png",
     "product": "AI資安解決方案",
     "stage": "新創企業",
     "found": "114年8月21日",
@@ -2446,7 +2465,6 @@ const TEAMS = {
   {
     "index": 34,
     "name": "無限未來有限公司",
-    "tagline": "以數位科技串聯日常永續行動與可視化影響力",
     "product": "永續存摺 Sustainable Passbook；客製化軟體與 LINE 應用開發、數位人才培訓及技術顧問服務。",
     "stage": "新創企業",
     "found": "110年5月27日",
@@ -2469,7 +2487,6 @@ const TEAMS = {
   {
     "index": 35,
     "name": "CumuAI",
-    "tagline": "用 AI 看懂結構平面圖，自動建出 3D 模型，幫營造廠快速算出蓋房子要多少材料、要花多少錢。",
     "product": "AI 讀圖建模與算量系統",
     "stage": "新創團隊",
     "found": "尚未登記",
@@ -2492,7 +2509,8 @@ const TEAMS = {
   {
     "index": 36,
     "name": "邦妮沃克有限公司",
-    "tagline": "電商營運大腦，AI 智慧多通路管理",
+    "youtube": "AVNhuqWXBDU",
+    "youtubeThumbnail": "video-thumbnail.png",
     "product": "電商 AI ERP SaaS（AI 營運決策系統）",
     "stage": "新創企業",
     "found": "113年11月27日",
@@ -2515,7 +2533,6 @@ const TEAMS = {
   {
     "index": 37,
     "name": "築循科技股份有限公司",
-    "tagline": "裝修保護材料，從一次性耗材，成為可以循環利用的資產",
     "product": "建築與裝修保護循環服務，包含可回收材料租賃（含安裝、拆除回收）、清潔整備再配置與可回收保護材料販售；未來旗下保互佳服務住宅與社區，快可立服務商用空間與展覽場地。",
     "stage": "新創企業",
     "found": "115年9月2日",
@@ -2538,10 +2555,8 @@ const TEAMS = {
   {
     "index": 38,
     "name": "DanceGAI",
-    "tagline": "音樂遊戲AI創作平台",
     "product": "AI 音樂遊戲譜面生成平台，透過人工智慧分析歌曲節奏、結構與音樂特徵，自動生成適合音樂遊戲遊玩的譜面，並提供線上生成與遊玩體驗。",
     "stage": "新創團隊",
-    "found": "115年8月",
     "funding": "3F（Family、Friend、Fool）",
     "section": [
       "<p>DanceGAI 運用 AI 分析歌曲的節奏、拍點、結構與難度，將音樂自動轉換為可直接遊玩的音樂遊戲譜面。傳統譜面製作仰賴創作者反覆聆聽、編排音符及測試，耗時且需要專業經驗；DanceGAI 只需上傳歌曲，就能快速生成譜面，降低創作門檻並加快遊戲內容產製。目前已推出線上 AI 譜面生成服務，未來將持續開發譜面編輯、即時遊玩及多人互動功能，串連歌曲生成、編輯與遊玩體驗，打造從「歌曲 → AI 創作 → 遊玩」的一站式音樂遊戲創作平台。</p>",
@@ -2561,7 +2576,8 @@ const TEAMS = {
   {
     "index": 39,
     "name": "谷田有限公司",
-    "tagline": "打造一家具社會責任、富含文化底蘊的餐廳，為顧客帶來獨特的花蓮在地風味的飲食體驗。",
+    "coverImage": "team_photo_1.jpg",
+    "contentImages": ["cover.jpg","team_photo_2.jpg"],
     "product": "便當預訂｜團體餐食｜客製餐飲｜冷凍商品",
     "stage": "新創企業",
     "found": "113年11月4日",
@@ -2574,18 +2590,13 @@ const TEAMS = {
     "web": "https://www.facebook.com/Fong038",
     "resource": "常溫、冷凍真空包製作廠合作",
     "imgs": 2,
-    "imageOrder": [2, 1],
     "tags": 0,
-    "coverAlt": "豐曉田的滷肉飯與花蓮在地菜色",
-    "imageAlts": [
-      "豐曉田團隊於市集攤位合照",
-      "原民百萬創業競賽獲獎合照"
-    ]
+    "coverAlt": "豐曉田團隊於市集攤位合照",
+    "imageAlts": ["豐曉田的滷肉飯與花蓮在地菜色","原民百萬創業競賽獲獎合照"]
   },
   {
     "index": 40,
     "name": "鈳洛數位股份有限公司",
-    "tagline": "您生活的夥伴",
     "product": "鈳洛數位以 AI 軟體、AMR 導航、智慧保全與 IoT 系統整合為核心，並串聯智慧社區、智慧工地、綠能與環境潔淨夥伴，為客戶提供從需求盤點、設計、建置到維運的一站式服務。",
     "stage": "新創企業",
     "found": "110年7月8日",
@@ -2608,7 +2619,6 @@ const TEAMS = {
   {
     "index": 41,
     "name": "Oriel 見守",
-    "tagline": "讓閒置手機，繼續守護家裡",
     "product": "居家監視器 App「Oriel 見守」（iOS），把閒置 iPhone 變成居家攝影機；進階功能採 Premium 訂閱",
     "stage": "新創團隊",
     "found": "尚未登記",
@@ -2631,7 +2641,6 @@ const TEAMS = {
   {
     "index": 42,
     "name": "綠憩植研科技有限公司",
-    "tagline": "以專利均水技術，讓室內植栽更好養、更好看、更適合送禮",
     "product": "低維護室內植栽系統、企業送禮、情境配件、DIY體驗與園藝療癒應用",
     "stage": "新創企業",
     "found": "115年5月13日",
@@ -2676,10 +2685,8 @@ const TEAMS = {
   {
     "index": 44,
     "name": "極光安全",
-    "tagline": "當危險來臨時，讓呼救能被聽見",
     "product": "個人安全輔助App，透過聲音分析當下是否處於危險，自動發送求救訊號。",
     "stage": "新創團隊",
-    "found": "預計2027年登記",
     "funding": "3F（Family、Friend、Fool）",
     "section": [
       "<p>極光安全是一款個人安全輔助 App，協助使用者在不便操作手機時，仍可於6秒內發出求救訊號。啟用防護後，系統依聲音與動作設定留意異常狀態，並可選用裝置端或雲端 AI 分析事件音訊。使用者也能直接啟動靜音或響亮 SOS。</p><p>當發生危險時，透過 LINE、Telegram、推播、簡訊、電話等管道聯絡指定親友，分享當下的位置、音訊、影片、路徑，讓親友取得可供判斷與協助的線索，掌握救援的黃金時刻。</p>",
@@ -2699,7 +2706,6 @@ const TEAMS = {
   {
     "index": 45,
     "name": "天翊綠能科技股份有限公司",
-    "tagline": "以低溫常壓解聚，讓廢複材重回高值材料供應鏈",
     "product": "低溫常壓複材化學解聚、廢複材回收處理、再生碳纖維氈／板材／管材／複合塑膠粒等材料供應",
     "stage": "新創企業",
     "found": "112年7月17日",
@@ -2722,7 +2728,8 @@ const TEAMS = {
   {
     "index": 46,
     "name": "好命生醫股份有限公司",
-    "tagline": "讀懂身體，陪你走好每一步",
+    "youtube": "wisb3hDbzmE",
+    "youtubeThumbnail": "video-thumbnail.png",
     "product": "Homnia Insight（健康輸入／檢測層：血檢、代謝體、腸道菌相、生活型態、問卷、Apple Health穿戴，基因檢測規劃中）、Homnia AI（人工審編雙知識庫解讀，建議皆可追溯出處）、Homnia Formula（個人化營養與介入方案），並提供 MetaGuard 代謝體檢測系列（Age覓齡／Cardio心安／Premium進階／Pro專業）",
     "stage": "新創企業",
     "found": "114年7月22日",
