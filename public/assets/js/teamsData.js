@@ -405,7 +405,7 @@ const TEAMS = {
       ],
       product: ["禾一文化傳承舞團(表演藝術、文創產業、舞蹈教學)"],
       tags: [0],
-      web: "https://www.facebook.com/hoyidancecrew/",
+      web: "https://hoyidancecrew.wixsite.com/hoyidance",
       fb: 'https://www.facebook.com/hoyidancecrew/',
     },
     {
@@ -649,7 +649,6 @@ const TEAMS = {
       ],
       product: ["360 Peak 沉浸式音響"],
       tags: [0],
-      web: "https://www.facebook.com/Level10ForLife/?locale=zh_TW",
       fb: 'https://www.facebook.com/Level10ForLife',
       podcast: 'https://baabao.com/single-episode/6708776?to=1621928071814&s=JOF13',
     },
@@ -696,8 +695,7 @@ const TEAMS = {
       product: ["免水洗寵物乾洗粉、天然環保洗護用品及智慧型寵物清潔護理產品與服務"],
       tags: [0],
       web: "https://www.pinkoi.com/store/catlantis",
-      fb: 'https://www.facebook.com/www.catlantis.tv',
-      ig: 'https://www.instagram.com/catlantis_8cat/',
+      fb: 'https://www.facebook.com/catlantis.co/',
       podcast: 'https://baabao.com/single-episode/6509878?to=1621927994779&s=DMvnw',
     },
     {
@@ -712,8 +710,6 @@ const TEAMS = {
       product: ["Outrange運動衣物"],
       tags: [0],
       web: 'https://www.outrange.com.tw/',
-      fb: 'https://www.facebook.com/outrangeselect/',
-      ig: 'https://www.instagram.com/outrange_select/',
       podcast: 'https://baabao.com/single-episode/6672589?to=1621928045504&s=JnLax',
     },
   ],
@@ -761,8 +757,6 @@ const TEAMS = {
       product: ["AI 中文教學工具箱、AI 客製化華語教材與學習歷程平台、Chinese Fluent Club 線上中文讀說俱樂部、大話中文雙週刊與文化線上課程"],
       tags: [0],
       web: "https://dahua.ai/",
-      fb: 'https://www.facebook.com/dahuachinese',
-      ig: 'https://www.instagram.com/dahuachinese/',
     },
     {
       hidden: true,
@@ -854,7 +848,6 @@ const TEAMS = {
       product: ["「PressureDOT 即時腹內壓力監測膠囊」- 結合硬體與醫學專業，提供醫護人員即時、安全的腹內壓力監測工具"],
       tags: [0],
       web: "https://www.dotspaceinc.com/index.php?lang=tw",
-      fb: 'https://www.facebook.com/pressuredot',
     },
     {
       found: "110年12月01日",
@@ -871,7 +864,6 @@ const TEAMS = {
     },
     {
       found: "109年04月27日",
-      web: "https://www.facebook.com/originlimit",
       index: 10,
       name: '連橫生技股份有限公司',
       youtube: 'wWvf_47BVD8',
@@ -914,7 +906,6 @@ const TEAMS = {
       product: ["專為自媒體、知識創作者、線上教育、企業內訓打造的一站式SaaS系統。"],
       tags: [0],
       web: "https://urfit.com.tw/",
-      fb: 'https://www.facebook.com/kolable.cc',
     },
     {
       found: "109年12月24日",
@@ -1328,7 +1319,6 @@ const TEAMS = {
         '目前核心團隊成員共有8位，皆有傳統農業、製造、服務以及軟體開發經驗，在ESG的領域上平均具有5年以上的實戰經驗，團隊曾參與SIIR計畫、荷蘭阿姆斯特丹發表等相關競賽，不僅獲獎且成果豐碩。對於農業碳足跡及服務創新研發計畫均有豐富的經驗，創辦人馮亦澤更擁有ISO14064、67、68、64-2、SBTi等相關訓練及經歷，同時為2024UNFCCC觀察員資格。洰晟期望透過建置碳數據資料庫衍生至碳盤查及碳足跡相關服務，以共享服務作為營運模式，拓展服務實現企業影響力，並且改善台灣產業現狀，提高產業及農業供應鏈的效率，並推動產業（農業）的綠色轉型，以目標性、科學化的方式竹縣實現減碳增益，促使產業碳中和，並邁向淨零目標。'
       ],
       tags: [0],
-      web: "https://www.instagram.com/p/DJInEZwNhoE/",
       resource: '投資人、企業合作機會、使用回饋',
     },
     {
