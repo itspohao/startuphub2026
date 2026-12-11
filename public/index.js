@@ -23,7 +23,25 @@ function createMobileList(data, year) {
     .attr('href', `./intro.html?team=${data.index}&year=${year}`)
     .attr('aria-label', `查看${data.name}團隊介紹`);
   var avatar = $('<div>').addClass('list-item-avatar');
-  $('<img>').addClass('avatar').attr('src', img).attr('alt', `${data.name} logo`).appendTo(avatar);
+  var logoFrame = $('<span>').addClass('mobile-logo-frame').appendTo(avatar);
+  var logo = $('<img>')
+    .addClass('avatar')
+    .attr({ src: img, alt: `${data.name} logo`, decoding: 'async' })
+    .appendTo(logoFrame);
+  var logoLayouts = window.MOBILE_LOGO_LAYOUT || {};
+  var logoLayout = logoLayouts[`${year}/${assetIndex}`];
+  if (logoLayout) {
+    logoFrame.addClass('mobile-logo-frame--normalized');
+    logo.css({
+      width: `${logoLayout.width}px`,
+      left: `${logoLayout.left}px`,
+      top: `${logoLayout.top}px`,
+    });
+    logo.on('error', function () {
+      logoFrame.removeClass('mobile-logo-frame--normalized');
+      logo.css({ width: '', left: '', top: '' });
+    });
+  }
   var content = $('<h2>').addClass('list-item-content').text(data.name);
   var chevron = $('<div>').addClass('list-item-chevron').attr('aria-hidden', 'true');
   $('<i>').addClass('fa fa-chevron-right').appendTo(chevron);
